@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Alarm rules for gamma dose-rate networks in rain"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - {family-names: Shin, given-names: Myeongsik}
+  - {family-names: Lee, given-names: Jihee}
+  - {family-names: Park, given-names: Jungmi}
+  - {family-names: Lee, given-names: Sungmin}
+  - {family-names: Lee, given-names: Yejin}
+  - {family-names: Kang, given-names: Ku, orcid: "https://orcid.org/0000-0001-8739-218X"}

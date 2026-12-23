@@ -1,0 +1,449 @@
+country,rule,release,size,diff
+US,separate,c1,0.25,-2.438
+US,separate,c1,0.5,-47.08
+US,separate,c1,0.75,-76.889
+US,separate,c1,1.0,-35.735
+US,separate,c1,1.25,2.583
+US,separate,c1,1.5,2.057
+US,separate,c1,2.0,0.702
+US,separate,c3,0.25,-4.715
+US,separate,c3,0.5,-56.39
+US,separate,c3,0.75,-79.581
+US,separate,c3,1.0,-17.375
+US,separate,c3,1.25,1.216
+US,separate,c3,1.5,0.868
+US,separate,c3,2.0,0.3
+US,separate,c6,0.25,-7.148
+US,separate,c6,0.5,-61.749
+US,separate,c6,0.75,-79.304
+US,separate,c6,1.0,-9.438
+US,separate,c6,1.25,0.146
+US,separate,c6,1.5,0.219
+US,separate,c6,2.0,0.081
+US,separate,c12,0.25,-10.823
+US,separate,c12,0.5,-65.418
+US,separate,c12,0.75,-75.144
+US,separate,c12,1.0,-3.731
+US,separate,c12,1.25,-0.016
+US,separate,c12,1.5,0.037
+US,separate,c12,2.0,0.013
+US,separate,c24,0.25,-15.179
+US,separate,c24,0.5,-66.579
+US,separate,c24,0.75,-66.495
+US,separate,c24,1.0,-1.162
+US,separate,c24,1.25,-0.038
+US,separate,c24,1.5,0.006
+US,separate,c24,2.0,0.0
+US,separate,Iwaki Chuodai,0.25,-3.455
+US,separate,Iwaki Chuodai,0.5,-48.032
+US,separate,Iwaki Chuodai,0.75,-76.777
+US,separate,Iwaki Chuodai,1.0,-36.511
+US,separate,Iwaki Chuodai,1.25,-0.292
+US,separate,Iwaki Chuodai,1.5,0.194
+US,separate,Iwaki Chuodai,2.0,0.1
+US,separate,Tamura gym,0.25,-2.577
+US,separate,Tamura gym,0.5,-45.098
+US,separate,Tamura gym,0.75,-73.543
+US,separate,Tamura gym,1.0,-34.489
+US,separate,Tamura gym,1.25,2.25
+US,separate,Tamura gym,1.5,1.679
+US,separate,Tamura gym,2.0,0.266
+US,separate,Kawauchi office,0.25,-2.588
+US,separate,Kawauchi office,0.5,-45.093
+US,separate,Kawauchi office,0.75,-73.658
+US,separate,Kawauchi office,1.0,-34.521
+US,separate,Kawauchi office,1.25,2.306
+US,separate,Kawauchi office,1.5,1.73
+US,separate,Kawauchi office,2.0,0.323
+US,separate,Kawauchi clinic,0.25,-2.911
+US,separate,Kawauchi clinic,0.5,-45.008
+US,separate,Kawauchi clinic,0.75,-73.557
+US,separate,Kawauchi clinic,1.0,-35.732
+US,separate,Kawauchi clinic,1.25,0.049
+US,separate,Kawauchi clinic,1.5,-0.119
+US,separate,Kawauchi clinic,2.0,-0.57
+US,separate,Kawauchi Wariyama,0.25,-3.093
+US,separate,Kawauchi Wariyama,0.5,-45.629
+US,separate,Kawauchi Wariyama,0.75,-74.799
+US,separate,Kawauchi Wariyama,1.0,-36.281
+US,separate,Kawauchi Wariyama,1.25,-0.475
+US,separate,Kawauchi Wariyama,1.5,0.286
+US,separate,Kawauchi Wariyama,2.0,0.046
+US,separate,Shirakawa,0.25,-7.035
+US,separate,Shirakawa,0.5,-56.52
+US,separate,Shirakawa,0.75,-75.716
+US,separate,Shirakawa,1.0,-19.994
+US,separate,Shirakawa,1.25,-0.221
+US,separate,Shirakawa,1.5,-0.03
+US,separate,Shirakawa,2.0,0.002
+US,separate,Aizuwakamatsu,0.25,-3.649
+US,separate,Aizuwakamatsu,0.5,-47.589
+US,separate,Aizuwakamatsu,0.75,-76.308
+US,separate,Aizuwakamatsu,1.0,-36.076
+US,separate,Aizuwakamatsu,1.25,-0.323
+US,separate,Aizuwakamatsu,1.5,0.047
+US,separate,Aizuwakamatsu,2.0,0.037
+US,separate,Minamiaizu,0.25,-3.786
+US,separate,Minamiaizu,0.5,-51.052
+US,separate,Minamiaizu,0.75,-77.077
+US,separate,Minamiaizu,1.0,-27.454
+US,separate,Minamiaizu,1.25,0.54
+US,separate,Minamiaizu,1.5,0.489
+US,separate,Minamiaizu,2.0,0.149
+US,separate,Iwaki,0.25,-3.009
+US,separate,Iwaki,0.5,-45.973
+US,separate,Iwaki,0.75,-75.95
+US,separate,Iwaki,1.0,-36.864
+US,separate,Iwaki,1.25,-0.268
+US,separate,Iwaki,1.5,0.483
+US,separate,Iwaki,2.0,0.18
+US,separate,Fukushima City,0.25,-9.02
+US,separate,Fukushima City,0.5,-58.083
+US,separate,Fukushima City,0.75,-73.157
+US,separate,Fukushima City,1.0,-18.095
+US,separate,Fukushima City,1.25,-0.18
+US,separate,Fukushima City,1.5,-0.01
+US,separate,Fukushima City,2.0,0.004
+US,separate,Koriyama,0.25,-5.292
+US,separate,Koriyama,0.5,-48.947
+US,separate,Koriyama,0.75,-74.497
+US,separate,Koriyama,1.0,-35.187
+US,separate,Koriyama,1.25,-0.669
+US,separate,Koriyama,1.5,-0.079
+US,separate,Koriyama,2.0,0.008
+US,peak,c1,0.25,-0.174
+US,peak,c1,0.5,-2.888
+US,peak,c1,0.75,-50.832
+US,peak,c1,1.0,-36.082
+US,peak,c1,1.25,-0.915
+US,peak,c1,1.5,-0.18
+US,peak,c1,2.0,-0.008
+US,peak,c3,0.25,-0.274
+US,peak,c3,0.5,-4.878
+US,peak,c3,0.75,-59.497
+US,peak,c3,1.0,-18.396
+US,peak,c3,1.25,-0.392
+US,peak,c3,1.5,-0.076
+US,peak,c3,2.0,-0.006
+US,peak,c6,0.25,-0.397
+US,peak,c6,0.5,-6.766
+US,peak,c6,0.75,-62.527
+US,peak,c6,1.0,-9.489
+US,peak,c6,1.25,-0.29
+US,peak,c6,1.5,-0.029
+US,peak,c6,2.0,0.0
+US,peak,c12,0.25,-0.582
+US,peak,c12,0.5,-9.671
+US,peak,c12,0.75,-62.814
+US,peak,c12,1.0,-3.605
+US,peak,c12,1.25,-0.102
+US,peak,c12,1.5,-0.012
+US,peak,c12,2.0,0.0
+US,peak,c24,0.25,-0.905
+US,peak,c24,0.5,-13.457
+US,peak,c24,0.75,-57.936
+US,peak,c24,1.0,-1.101
+US,peak,c24,1.25,-0.049
+US,peak,c24,1.5,0.0
+US,peak,c24,2.0,0.0
+US,peak,Iwaki Chuodai,0.25,-0.167
+US,peak,Iwaki Chuodai,0.5,-3.003
+US,peak,Iwaki Chuodai,0.75,-48.936
+US,peak,Iwaki Chuodai,1.0,-34.18
+US,peak,Iwaki Chuodai,1.25,-0.74
+US,peak,Iwaki Chuodai,1.5,-0.115
+US,peak,Iwaki Chuodai,2.0,-0.003
+US,peak,Tamura gym,0.25,-0.118
+US,peak,Tamura gym,0.5,-2.577
+US,peak,Tamura gym,0.75,-48.673
+US,peak,Tamura gym,1.0,-34.428
+US,peak,Tamura gym,1.25,-0.872
+US,peak,Tamura gym,1.5,-0.128
+US,peak,Tamura gym,2.0,-0.046
+US,peak,Kawauchi office,0.25,-0.185
+US,peak,Kawauchi office,0.5,-2.567
+US,peak,Kawauchi office,0.75,-48.763
+US,peak,Kawauchi office,1.0,-34.478
+US,peak,Kawauchi office,1.25,-0.867
+US,peak,Kawauchi office,1.5,-0.125
+US,peak,Kawauchi office,2.0,-0.041
+US,peak,Kawauchi clinic,0.25,-0.248
+US,peak,Kawauchi clinic,0.5,-2.668
+US,peak,Kawauchi clinic,0.75,-48.146
+US,peak,Kawauchi clinic,1.0,-34.076
+US,peak,Kawauchi clinic,1.25,-0.942
+US,peak,Kawauchi clinic,1.5,-0.493
+US,peak,Kawauchi clinic,2.0,-0.603
+US,peak,Kawauchi Wariyama,0.25,-0.228
+US,peak,Kawauchi Wariyama,0.5,-2.776
+US,peak,Kawauchi Wariyama,0.75,-47.989
+US,peak,Kawauchi Wariyama,1.0,-34.157
+US,peak,Kawauchi Wariyama,1.25,-1.37
+US,peak,Kawauchi Wariyama,1.5,-0.148
+US,peak,Kawauchi Wariyama,2.0,-0.01
+US,peak,Shirakawa,0.25,-0.495
+US,peak,Shirakawa,0.5,-5.253
+US,peak,Shirakawa,0.75,-55.234
+US,peak,Shirakawa,1.0,-19.125
+US,peak,Shirakawa,1.25,-0.205
+US,peak,Shirakawa,1.5,-0.047
+US,peak,Shirakawa,2.0,-0.003
+US,peak,Aizuwakamatsu,0.25,-0.214
+US,peak,Aizuwakamatsu,0.5,-2.965
+US,peak,Aizuwakamatsu,0.75,-49.064
+US,peak,Aizuwakamatsu,1.0,-33.753
+US,peak,Aizuwakamatsu,1.25,-0.695
+US,peak,Aizuwakamatsu,1.5,-0.101
+US,peak,Aizuwakamatsu,2.0,-0.006
+US,peak,Minamiaizu,0.25,-0.066
+US,peak,Minamiaizu,0.5,-3.417
+US,peak,Minamiaizu,0.75,-53.769
+US,peak,Minamiaizu,1.0,-26.973
+US,peak,Minamiaizu,1.25,-0.439
+US,peak,Minamiaizu,1.5,-0.087
+US,peak,Minamiaizu,2.0,-0.006
+US,peak,Iwaki,0.25,-0.124
+US,peak,Iwaki,0.5,-2.883
+US,peak,Iwaki,0.75,-48.727
+US,peak,Iwaki,1.0,-34.903
+US,peak,Iwaki,1.25,-1.367
+US,peak,Iwaki,1.5,-0.165
+US,peak,Iwaki,2.0,-0.006
+US,peak,Fukushima City,0.25,-0.638
+US,peak,Fukushima City,0.5,-6.326
+US,peak,Fukushima City,0.75,-54.147
+US,peak,Fukushima City,1.0,-17.364
+US,peak,Fukushima City,1.25,-0.158
+US,peak,Fukushima City,1.5,-0.012
+US,peak,Fukushima City,2.0,0.0
+US,peak,Koriyama,0.25,-0.422
+US,peak,Koriyama,0.5,-3.542
+US,peak,Koriyama,0.75,-47.175
+US,peak,Koriyama,1.0,-32.323
+US,peak,Koriyama,1.25,-0.575
+US,peak,Koriyama,1.5,-0.085
+US,peak,Koriyama,2.0,0.0
+FI,separate,c1,0.25,-2.835
+FI,separate,c1,0.5,-46.805
+FI,separate,c1,0.75,-81.433
+FI,separate,c1,1.0,-31.882
+FI,separate,c1,1.25,2.704
+FI,separate,c1,1.5,1.872
+FI,separate,c1,2.0,0.162
+FI,separate,c3,0.25,-5.736
+FI,separate,c3,0.5,-64.179
+FI,separate,c3,0.75,-81.025
+FI,separate,c3,1.0,-15.07
+FI,separate,c3,1.25,1.086
+FI,separate,c3,1.5,0.541
+FI,separate,c3,2.0,0.027
+FI,separate,c6,0.25,-8.84
+FI,separate,c6,0.5,-72.541
+FI,separate,c6,0.75,-77.27
+FI,separate,c6,1.0,-8.693
+FI,separate,c6,1.25,0.122
+FI,separate,c6,1.5,0.092
+FI,separate,c6,2.0,-0.004
+FI,separate,c12,0.25,-14.153
+FI,separate,c12,0.5,-77.556
+FI,separate,c12,0.75,-68.444
+FI,separate,c12,1.0,-3.87
+FI,separate,c12,1.25,-0.056
+FI,separate,c12,1.5,-0.001
+FI,separate,c12,2.0,-0.007
+FI,separate,c24,0.25,-20.821
+FI,separate,c24,0.5,-77.934
+FI,separate,c24,0.75,-54.555
+FI,separate,c24,1.0,-1.514
+FI,separate,c24,1.25,-0.054
+FI,separate,c24,1.5,-0.007
+FI,separate,c24,2.0,-0.006
+FI,separate,Iwaki Chuodai,0.25,-4.505
+FI,separate,Iwaki Chuodai,0.5,-52.138
+FI,separate,Iwaki Chuodai,0.75,-81.392
+FI,separate,Iwaki Chuodai,1.0,-33.023
+FI,separate,Iwaki Chuodai,1.25,-0.377
+FI,separate,Iwaki Chuodai,1.5,0.149
+FI,separate,Iwaki Chuodai,2.0,-0.006
+FI,separate,Tamura gym,0.25,-2.97
+FI,separate,Tamura gym,0.5,-45.354
+FI,separate,Tamura gym,0.75,-78.89
+FI,separate,Tamura gym,1.0,-31.489
+FI,separate,Tamura gym,1.25,2.193
+FI,separate,Tamura gym,1.5,1.637
+FI,separate,Tamura gym,2.0,0.102
+FI,separate,Kawauchi office,0.25,-2.941
+FI,separate,Kawauchi office,0.5,-45.34
+FI,separate,Kawauchi office,0.75,-78.947
+FI,separate,Kawauchi office,1.0,-31.499
+FI,separate,Kawauchi office,1.25,2.181
+FI,separate,Kawauchi office,1.5,1.641
+FI,separate,Kawauchi office,2.0,0.124
+FI,separate,Kawauchi clinic,0.25,-3.423
+FI,separate,Kawauchi clinic,0.5,-45.721
+FI,separate,Kawauchi clinic,0.75,-78.779
+FI,separate,Kawauchi clinic,1.0,-32.622
+FI,separate,Kawauchi clinic,1.25,0.39
+FI,separate,Kawauchi clinic,1.5,0.342
+FI,separate,Kawauchi clinic,2.0,-0.037
+FI,separate,Kawauchi Wariyama,0.25,-3.831
+FI,separate,Kawauchi Wariyama,0.5,-46.874
+FI,separate,Kawauchi Wariyama,0.75,-79.657
+FI,separate,Kawauchi Wariyama,1.0,-33.754
+FI,separate,Kawauchi Wariyama,1.25,-0.186
+FI,separate,Kawauchi Wariyama,1.5,0.133
+FI,separate,Kawauchi Wariyama,2.0,-0.011
+FI,separate,Shirakawa,0.25,-9.417
+FI,separate,Shirakawa,0.5,-67.916
+FI,separate,Shirakawa,0.75,-76.479
+FI,separate,Shirakawa,1.0,-14.812
+FI,separate,Shirakawa,1.25,-0.27
+FI,separate,Shirakawa,1.5,-0.025
+FI,separate,Shirakawa,2.0,-0.007
+FI,separate,Aizuwakamatsu,0.25,-4.697
+FI,separate,Aizuwakamatsu,0.5,-51.928
+FI,separate,Aizuwakamatsu,0.75,-80.984
+FI,separate,Aizuwakamatsu,1.0,-32.178
+FI,separate,Aizuwakamatsu,1.25,-0.574
+FI,separate,Aizuwakamatsu,1.5,0.027
+FI,separate,Aizuwakamatsu,2.0,-0.0
+FI,separate,Minamiaizu,0.25,-4.506
+FI,separate,Minamiaizu,0.5,-56.372
+FI,separate,Minamiaizu,0.75,-80.932
+FI,separate,Minamiaizu,1.0,-23.14
+FI,separate,Minamiaizu,1.25,0.271
+FI,separate,Minamiaizu,1.5,0.204
+FI,separate,Minamiaizu,2.0,-0.002
+FI,separate,Iwaki,0.25,-3.365
+FI,separate,Iwaki,0.5,-47.414
+FI,separate,Iwaki,0.75,-80.955
+FI,separate,Iwaki,1.0,-34.259
+FI,separate,Iwaki,1.25,0.088
+FI,separate,Iwaki,1.5,0.368
+FI,separate,Iwaki,2.0,0.001
+FI,separate,Fukushima City,0.25,-12.875
+FI,separate,Fukushima City,0.5,-71.931
+FI,separate,Fukushima City,0.75,-72.084
+FI,separate,Fukushima City,1.0,-12.352
+FI,separate,Fukushima City,1.25,-0.282
+FI,separate,Fukushima City,1.5,-0.02
+FI,separate,Fukushima City,2.0,-0.007
+FI,separate,Koriyama,0.25,-7.63
+FI,separate,Koriyama,0.5,-56.408
+FI,separate,Koriyama,0.75,-78.575
+FI,separate,Koriyama,1.0,-31.383
+FI,separate,Koriyama,1.25,-0.936
+FI,separate,Koriyama,1.5,-0.053
+FI,separate,Koriyama,2.0,-0.006
+FI,peak,c1,0.25,-0.907
+FI,peak,c1,0.5,-22.158
+FI,peak,c1,0.75,-79.958
+FI,peak,c1,1.0,-36.817
+FI,peak,c1,1.25,-1.14
+FI,peak,c1,1.5,-0.061
+FI,peak,c1,2.0,-0.011
+FI,peak,c3,0.25,-1.578
+FI,peak,c3,0.5,-37.531
+FI,peak,c3,0.75,-81.876
+FI,peak,c3,1.0,-17.397
+FI,peak,c3,1.25,-0.367
+FI,peak,c3,1.5,-0.036
+FI,peak,c3,2.0,-0.012
+FI,peak,c6,0.25,-2.131
+FI,peak,c6,0.5,-48.264
+FI,peak,c6,0.75,-77.187
+FI,peak,c6,1.0,-9.337
+FI,peak,c6,1.25,-0.222
+FI,peak,c6,1.5,-0.021
+FI,peak,c6,2.0,-0.012
+FI,peak,c12,0.25,-3.46
+FI,peak,c12,0.5,-58.281
+FI,peak,c12,0.75,-68.216
+FI,peak,c12,1.0,-3.96
+FI,peak,c12,1.25,-0.103
+FI,peak,c12,1.5,-0.003
+FI,peak,c12,2.0,-0.007
+FI,peak,c24,0.25,-5.079
+FI,peak,c24,0.5,-65.089
+FI,peak,c24,0.75,-54.469
+FI,peak,c24,1.0,-1.519
+FI,peak,c24,1.25,-0.057
+FI,peak,c24,1.5,0.0
+FI,peak,c24,2.0,-0.006
+FI,peak,Iwaki Chuodai,0.25,-0.785
+FI,peak,Iwaki Chuodai,0.5,-25.092
+FI,peak,Iwaki Chuodai,0.75,-77.974
+FI,peak,Iwaki Chuodai,1.0,-33.799
+FI,peak,Iwaki Chuodai,1.25,-0.885
+FI,peak,Iwaki Chuodai,1.5,-0.05
+FI,peak,Iwaki Chuodai,2.0,-0.012
+FI,peak,Tamura gym,0.25,-0.656
+FI,peak,Tamura gym,0.5,-21.008
+FI,peak,Tamura gym,0.75,-77.351
+FI,peak,Tamura gym,1.0,-35.879
+FI,peak,Tamura gym,1.25,-1.23
+FI,peak,Tamura gym,1.5,-0.074
+FI,peak,Tamura gym,2.0,-0.012
+FI,peak,Kawauchi office,0.25,-0.651
+FI,peak,Kawauchi office,0.5,-21.014
+FI,peak,Kawauchi office,0.75,-77.426
+FI,peak,Kawauchi office,1.0,-35.899
+FI,peak,Kawauchi office,1.25,-1.231
+FI,peak,Kawauchi office,1.5,-0.075
+FI,peak,Kawauchi office,2.0,-0.011
+FI,peak,Kawauchi clinic,0.25,-0.758
+FI,peak,Kawauchi clinic,0.5,-20.978
+FI,peak,Kawauchi clinic,0.75,-76.457
+FI,peak,Kawauchi clinic,1.0,-35.512
+FI,peak,Kawauchi clinic,1.25,-1.229
+FI,peak,Kawauchi clinic,1.5,-0.112
+FI,peak,Kawauchi clinic,2.0,-0.048
+FI,peak,Kawauchi Wariyama,0.25,-0.929
+FI,peak,Kawauchi Wariyama,0.5,-21.481
+FI,peak,Kawauchi Wariyama,0.75,-76.417
+FI,peak,Kawauchi Wariyama,1.0,-35.737
+FI,peak,Kawauchi Wariyama,1.25,-1.126
+FI,peak,Kawauchi Wariyama,1.5,-0.081
+FI,peak,Kawauchi Wariyama,2.0,-0.012
+FI,peak,Shirakawa,0.25,-2.024
+FI,peak,Shirakawa,0.5,-41.164
+FI,peak,Shirakawa,0.75,-75.286
+FI,peak,Shirakawa,1.0,-14.821
+FI,peak,Shirakawa,1.25,-0.28
+FI,peak,Shirakawa,1.5,-0.025
+FI,peak,Shirakawa,2.0,-0.007
+FI,peak,Aizuwakamatsu,0.25,-0.944
+FI,peak,Aizuwakamatsu,0.5,-25.254
+FI,peak,Aizuwakamatsu,0.75,-77.843
+FI,peak,Aizuwakamatsu,1.0,-32.81
+FI,peak,Aizuwakamatsu,1.25,-0.855
+FI,peak,Aizuwakamatsu,1.5,-0.055
+FI,peak,Aizuwakamatsu,2.0,-0.007
+FI,peak,Minamiaizu,0.25,-1.043
+FI,peak,Minamiaizu,0.5,-29.579
+FI,peak,Minamiaizu,0.75,-80.026
+FI,peak,Minamiaizu,1.0,-24.692
+FI,peak,Minamiaizu,1.25,-0.573
+FI,peak,Minamiaizu,1.5,-0.059
+FI,peak,Minamiaizu,2.0,-0.012
+FI,peak,Iwaki,0.25,-0.597
+FI,peak,Iwaki,0.5,-21.934
+FI,peak,Iwaki,0.75,-77.714
+FI,peak,Iwaki,1.0,-36.204
+FI,peak,Iwaki,1.25,-1.079
+FI,peak,Iwaki,1.5,-0.076
+FI,peak,Iwaki,2.0,-0.019
+FI,peak,Fukushima City,0.25,-2.799
+FI,peak,Fukushima City,0.5,-46.615
+FI,peak,Fukushima City,0.75,-71.262
+FI,peak,Fukushima City,1.0,-12.317
+FI,peak,Fukushima City,1.25,-0.287
+FI,peak,Fukushima City,1.5,-0.02
+FI,peak,Fukushima City,2.0,-0.007
+FI,peak,Koriyama,0.25,-1.598
+FI,peak,Koriyama,0.5,-26.563
+FI,peak,Koriyama,0.75,-74.715
+FI,peak,Koriyama,1.0,-31.341
+FI,peak,Koriyama,1.25,-0.946
+FI,peak,Koriyama,1.5,-0.057
+FI,peak,Koriyama,2.0,-0.006

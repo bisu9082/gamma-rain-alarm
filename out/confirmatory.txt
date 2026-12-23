@@ -1,0 +1,13 @@
+US first_test: peak removal better at 6 h 31/40, worse at some duration 7/40; rain-specific worse at 1 h 40/40, better at 24 h 38/40
+FI first_test: peak removal better at 6 h 27/27, worse at some duration 0/27; rain-specific worse at 1 h 27/27, better at 24 h 27/27
+US second_test: peak removal better at 6 h 10/13, worse at some duration 4/13; rain-specific worse at 1 h 12/13, better at 24 h 12/13
+  R2>=0.3 only: better 7, worse 2 of 8
+US first_test: peak removal minus uniform, triangle 6 h: -23.9 [-31.2, -17.0]
+US first_test: peak removal minus uniform, rise 1 h, half-life 8 h: -12.8 [-18.9, -7.0]
+US first_test: peak removal minus uniform, three 1 h pulses: -21.6 [-28.5, -15.0]
+US first_test: false alarms peak removal 700, uniform 671, ratio 1.04
+FI first_test: peak removal minus uniform, triangle 6 h: -45.7 [-49.6, -41.5]
+FI first_test: peak removal minus uniform, rise 1 h, half-life 8 h: -33.6 [-37.7, -29.2]
+FI first_test: peak removal minus uniform, three 1 h pulses: -32.1 [-35.2, -28.9]
+FI first_test: false alarms peak removal 408, uniform 455, ratio 0.90
+US second_test: difference between low and high R2 groups at 6 h 21.0 [4.3, 37.2], groups 5 and 8; false alarms in the high group 67 against 66, ratio 1.02
