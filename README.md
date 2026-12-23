@@ -28,3 +28,5 @@ Run the scripts in this folder and in this order. Results are written to `out/`.
 Assumption to know about: a RadNet time stamp is read as the end of the averaging hour.
 
 Licence: MIT for the code. Finnish data are used under CC BY 4.0 (STUK and the Finnish Meteorological Institute).
+
+Cite as: Shin, M., Lee, J., Park, J., Lee, S., Lee, Y., Kang, K. (2026). Alarm rules for gamma dose-rate networks in rain (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25566778
