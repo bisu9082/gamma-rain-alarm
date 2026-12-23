@@ -14,6 +14,7 @@ Code for the paper "Rain-specific alarm thresholds in gamma dose-rate networks d
     python 9_supplement_tables.py        # tables of the supplementary material (LaTeX)
     python 10_alarm_share.py             # division of false alarms between wet and dry hours, figure 5, about 5 min
     python 11_background.py              # thresholds relative to the background of each station
+    python 12_rain_alone.py              # alarms that rain alone would have raised, about 1 min
 
 Run the scripts in this folder and in this order. Results are written to `out/`. Random seeds are fixed.
 
@@ -30,4 +31,4 @@ Assumption to know about: a RadNet time stamp is read as the end of the averagin
 
 Licence: MIT for the code. Finnish data are used under CC BY 4.0 (STUK and the Finnish Meteorological Institute).
 
-Cite as: Shin, M., Lee, J., Park, J., Lee, S., Lee, Y., Kang, K. (2026). Alarm rules for gamma dose-rate networks in rain (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25566778
+Cite as: Shin, M., Lee, J., Park, J., Lee, S., Lee, Y., Kang, K. (2026). Alarm rules for gamma dose-rate networks in rain (v1.0.2). Zenodo. https://doi.org/10.5281/zenodo.25566777 (this DOI always leads to the latest version)
