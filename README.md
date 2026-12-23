@@ -15,6 +15,7 @@ Code for the paper "Rain-specific alarm thresholds in gamma dose-rate networks d
     python 10_alarm_share.py             # division of false alarms between wet and dry hours, figure 5, about 5 min
     python 11_background.py              # thresholds relative to the background of each station
     python 12_rain_alone.py              # alarms that rain alone would have raised, about 1 min
+    python 13_operating_curves.py        # detection against the false-alarm rate, about 3 min
 
 Run the scripts in this folder and in this order. Results are written to `out/`. Random seeds are fixed.
 
