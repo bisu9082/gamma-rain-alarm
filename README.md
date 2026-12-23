@@ -13,6 +13,7 @@ Code for the paper "Rain-specific alarm thresholds in gamma dose-rate networks d
     python 8_dry_alarms.py               # time of day of dry-weather alarms, under 1 min
     python 9_supplement_tables.py        # tables of the supplementary material (LaTeX)
     python 10_alarm_share.py             # division of false alarms between wet and dry hours, figure 5, about 5 min
+    python 11_background.py              # thresholds relative to the background of each station
 
 Run the scripts in this folder and in this order. Results are written to `out/`. Random seeds are fixed.
 
