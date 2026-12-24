@@ -1,0 +1,17 @@
+test,country,stations,value,lo,hi,p
+"H1 scaled minus unscaled correction, 1 h, 0.75",US,40,27.536,21.472,33.768,
+"rank correlation of R2 and effect of the correction, 6 h, 0.75",US,40,-0.755,,,0.0
+"30 groups within 300 km: rain-specific minus uniform, rain start, 1 h, 1",US,53,69.374,64.82,73.466,
+"30 groups within 300 km: rain-specific minus uniform, rain start, 1 h, 0.75",US,53,30.159,26.071,33.943,
+"30 groups within 300 km: rain-specific minus uniform, rain start, 24 h, 0.75",US,53,-29.752,-33.653,-25.538,
+"30 groups within 300 km: rain-specific minus uniform, dry start, 1 h, 1",US,53,-42.167,-45.027,-39.249,
+"30 groups within 300 km: rain-specific minus uniform, dry start, 1 h, 0.75",US,53,-83.4,-90.366,-74.704,
+"30 groups within 300 km: rain-specific minus uniform, dry start, 24 h, 0.75",US,53,-68.699,-73.906,-62.367,
+"H1 scaled minus unscaled correction, 1 h, 0.75",FI,27,45.536,42.314,48.74,
+"rank correlation of R2 and effect of the correction, 6 h, 0.75",FI,27,-0.189,,,0.344
+"5 groups within 300 km: rain-specific minus uniform, rain start, 1 h, 1",FI,27,71.761,69.693,73.865,
+"5 groups within 300 km: rain-specific minus uniform, rain start, 1 h, 0.75",FI,27,44.718,41.724,46.835,
+"5 groups within 300 km: rain-specific minus uniform, rain start, 24 h, 0.75",FI,27,-23.223,-25.146,-20.9,
+"5 groups within 300 km: rain-specific minus uniform, dry start, 1 h, 1",FI,27,-39.136,-41.464,-36.308,
+"5 groups within 300 km: rain-specific minus uniform, dry start, 1 h, 0.75",FI,27,-90.274,-93.382,-86.89,
+"5 groups within 300 km: rain-specific minus uniform, dry start, 24 h, 0.75",FI,27,-56.746,-61.69,-51.502,

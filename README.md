@@ -1,6 +1,6 @@
 # Alarm rules for gamma dose-rate networks in rain
 
-Code for the paper "Rain-Specific Alarm Thresholds in Gamma Dose-Rate Networks: Detection Performance at Matched False-Alarm Rates" (manuscript in preparation). It rebuilds every number from public raw data. Raw data are not included; the result tables are in `out/` and the figures in `figures/`.
+Code for the paper "Rain-specific and single alarm thresholds in gamma dose-rate networks: detection of releases at matched false-alarm rates" (manuscript in preparation). It rebuilds every number from public raw data. Raw data are not included; the result tables are in `out/` and the figures in `figures/`.
 
     pip install -r requirements.txt      # also needs curl and pdftotext (poppler)
     python 1_download.py                 # about 15 min, writes ./raw
@@ -16,10 +16,12 @@ Code for the paper "Rain-Specific Alarm Thresholds in Gamma Dose-Rate Networks: 
     python 11_background.py              # thresholds relative to the background of each station
     python 12_rain_alone.py              # alarms that rain alone would have raised, about 1 min
     python 13_operating_curves.py        # detection against the false-alarm rate, about 3 min
+    python 14_further_hypotheses.py      # hypotheses H1 and H2, and groups of neighbouring stations, under 1 min
+    python 15_limit_parts.py             # parts of the detection limit: noise, dry weather, rain, about 1 min
 
 Run the scripts in this folder and in this order. Results are written to `out/`. Random seeds are fixed.
 
-Figures in the paper: 1 = `fig1`, 2 = `fig2`, 3 = `fig6`, 4 = `fig3`, 5 = `fig5`; supplement: S1 = `figS1`, S2 = `fig4`.
+Figures in the paper: 1 = `fig1`, 2 = `fig7`, 3 = `fig2`, 4 = `fig6`, 5 = `fig3`, 6 = `fig4`, 7 = `fig5`; supplement: S1 = `figS1`. Table S8 is taken from `out/further.csv`.
 
 | Source | Used for | Where |
 |---|---|---|
@@ -34,4 +36,4 @@ Assumption to know about: a RadNet time stamp is read as the end of the averagin
 
 Licence: MIT for the code. Finnish data are used under CC BY 4.0 (STUK and the Finnish Meteorological Institute).
 
-Cite as: Shin, M., Lee, J., Park, J., Lee, S., Lee, Y., Kang, K. (2026). Alarm rules for gamma dose-rate networks in rain (v1.0.2). Zenodo. https://doi.org/10.5281/zenodo.25566777 (this DOI always leads to the latest version)
+Cite as: Shin, M., Lee, J., Park, J., Lee, S., Lee, Y., Kang, K. (2026). Alarm rules for gamma dose-rate networks in rain (v1.0.3). Zenodo. https://doi.org/10.5281/zenodo.25566777 (this DOI always leads to the latest version)
