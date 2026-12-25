@@ -1,0 +1,4 @@
+V1a and V1b: stations passing both: 46 of 53; without 5-minute precipitation: 2
+hours read as 0 mm with 5-minute values, all stations: 155142; with rain in the 5-minute values: 300
+hours with rain in the 5-minute values, all stations: 6482; read as 0 mm: 300; median share by station 0.0000, largest 0.7982
+V2: at least 40 stations -> passed

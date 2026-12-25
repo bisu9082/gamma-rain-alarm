@@ -18,7 +18,7 @@ for w in('US','FI'):
     N=[k for k in S if k[0]==w]; I=rng.integers(0,len(N),(5000,len(N)))
     for name,rule,sh in RUN:
         for t in TG:
-            Z=[O[k,t,sh] for k in N]; fa=np.array([z['false_alarms']['learned',rule]/z['years'] for z in Z])
+            Z=[O[k,t,sh] for k in N]; fa=np.array([sum(z['false_alarms']['learned',rule] for z in Z)/sum(z['years'] for z in Z)])  # pooled over stations, as in the text and Table S3
             for sn in('rain','dry'):
                 for c,f in(('c1',1.),('c6',.75)):
                     p=lambda f:np.array([100*(1-z['miss'][sn,'learned',rule,c,f].sum()/z['weeks'][sn].sum()) for z in Z]); d=p(f); T.append((w,name,t,sn,c,f,fa.mean(),d.mean(),*np.quantile(d[I].mean(1),[.025,.975]),p(0.).mean()))

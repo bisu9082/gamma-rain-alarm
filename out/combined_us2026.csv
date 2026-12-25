@@ -1,0 +1,641 @@
+country,period,rule,start,release,size,missed_pct,diff,lo,hi,stations_worse,stations_better,false_alarms_per_year
+US,2026,uniform,rain,c1,0.5,84.094,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,c1,0.75,64.429,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,c1,1.0,17.262,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,c1,1.25,2.56,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,c3,0.5,75.384,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,c3,0.75,51.036,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,c3,1.0,6.93,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,c3,1.25,0.142,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,c6,0.5,72.354,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,c6,0.75,45.839,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,c6,1.0,4.174,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,c6,1.25,0.077,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,c12,0.5,68.979,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,c12,0.75,41.392,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,c12,1.0,2.369,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,c12,1.25,0.039,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,c24,0.5,65.111,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,c24,0.75,35.583,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,c24,1.0,1.102,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,c24,1.25,0.013,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Iwaki Chuodai,0.5,81.073,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Iwaki Chuodai,0.75,71.012,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Iwaki Chuodai,1.0,29.832,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Iwaki Chuodai,1.25,0.805,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Tamura gym,0.5,79.776,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Tamura gym,0.75,64.045,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Tamura gym,1.0,18.57,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Tamura gym,1.25,2.073,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Kawauchi office,0.5,79.772,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Kawauchi office,0.75,64.126,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Kawauchi office,1.0,18.62,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Kawauchi office,1.25,2.043,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Kawauchi clinic,0.5,77.801,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Kawauchi clinic,0.75,62.305,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Kawauchi clinic,1.0,18.207,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Kawauchi clinic,1.25,1.878,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Kawauchi Wariyama,0.5,79.068,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Kawauchi Wariyama,0.75,66.634,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Kawauchi Wariyama,1.0,22.536,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Kawauchi Wariyama,1.25,1.108,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Shirakawa,0.5,76.262,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Shirakawa,0.75,63.948,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Shirakawa,1.0,18.259,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Shirakawa,1.25,0.171,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Aizuwakamatsu,0.5,80.968,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Aizuwakamatsu,0.75,72.3,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Aizuwakamatsu,1.0,31.997,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Aizuwakamatsu,1.25,0.644,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Minamiaizu,0.5,77.046,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Minamiaizu,0.75,59.37,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Minamiaizu,1.0,13.167,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Minamiaizu,1.25,0.375,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Iwaki,0.5,80.698,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Iwaki,0.75,68.572,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Iwaki,1.0,26.653,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Iwaki,1.25,1.167,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Fukushima City,0.5,71.603,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Fukushima City,0.75,52.346,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Fukushima City,1.0,10.039,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Fukushima City,1.25,0.142,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Koriyama,0.5,71.439,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Koriyama,0.75,51.621,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Koriyama,1.0,12.513,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,rain,Koriyama,1.25,0.602,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c1,0.5,99.759,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c1,0.75,98.641,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c1,1.0,41.084,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c1,1.25,0.683,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c3,0.5,99.157,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c3,0.75,96.332,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c3,1.0,19.896,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c3,1.25,0.167,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c6,0.5,97.861,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c6,0.75,93.415,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c6,1.0,10.249,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c6,1.25,0.142,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c12,0.5,95.456,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c12,0.75,87.862,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c12,1.0,4.091,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c12,1.25,0.051,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c24,0.5,91.123,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c24,0.75,78.088,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c24,1.0,1.241,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,c24,1.25,0.013,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Iwaki Chuodai,0.5,95.918,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Iwaki Chuodai,0.75,93.806,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Iwaki Chuodai,1.0,39.182,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Iwaki Chuodai,1.25,0.336,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Tamura gym,0.5,96.682,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Tamura gym,0.75,95.189,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Tamura gym,1.0,40.576,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Tamura gym,1.25,1.21,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Kawauchi office,0.5,96.722,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Kawauchi office,0.75,95.178,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Kawauchi office,1.0,40.602,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Kawauchi office,1.25,1.21,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Kawauchi clinic,0.5,96.332,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Kawauchi clinic,0.75,94.392,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Kawauchi clinic,1.0,40.275,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Kawauchi clinic,1.25,1.15,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Kawauchi Wariyama,0.5,95.852,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Kawauchi Wariyama,0.75,93.843,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Kawauchi Wariyama,1.0,40.337,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Kawauchi Wariyama,1.25,0.879,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Shirakawa,0.5,93.818,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Shirakawa,0.75,88.814,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Shirakawa,1.0,20.358,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Shirakawa,1.25,0.09,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Aizuwakamatsu,0.5,95.434,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Aizuwakamatsu,0.75,93.271,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Aizuwakamatsu,1.0,38.338,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Aizuwakamatsu,1.25,0.356,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Minamiaizu,0.5,96.308,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Minamiaizu,0.75,93.881,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Minamiaizu,1.0,29.255,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Minamiaizu,1.25,0.265,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Iwaki,0.5,96.551,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Iwaki,0.75,94.67,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Iwaki,1.0,39.926,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Iwaki,1.25,0.946,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Fukushima City,0.5,92.619,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Fukushima City,0.75,86.195,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Fukushima City,1.0,19.367,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Fukushima City,1.25,0.09,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Koriyama,0.5,94.368,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Koriyama,0.75,90.793,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Koriyama,1.0,36.729,0.0,0.0,0.0,0,0,11.277
+US,2026,uniform,dry,Koriyama,1.25,0.276,0.0,0.0,0.0,0,0,11.277
+US,2026,rain-specific,rain,c1,0.5,97.406,13.312,10.455,16.081,31,1,11.675
+US,2026,rain-specific,rain,c1,0.75,93.02,28.591,22.554,33.683,34,1,11.675
+US,2026,rain-specific,rain,c1,1.0,86.175,68.912,62.693,74.116,34,0,11.675
+US,2026,rain-specific,rain,c1,1.25,70.022,67.462,58.778,75.268,34,0,11.675
+US,2026,rain-specific,rain,c3,0.5,71.631,-3.754,-9.152,1.15,8,9,11.675
+US,2026,rain-specific,rain,c3,0.75,55.561,4.524,-1.068,9.508,7,1,11.675
+US,2026,rain-specific,rain,c3,1.0,44.725,37.796,33.065,41.861,34,0,11.675
+US,2026,rain-specific,rain,c3,1.25,31.616,31.474,25.202,37.303,33,0,11.675
+US,2026,rain-specific,rain,c6,0.5,46.254,-26.1,-35.278,-17.513,5,22,11.675
+US,2026,rain-specific,rain,c6,0.75,23.041,-22.798,-29.331,-16.532,2,24,11.675
+US,2026,rain-specific,rain,c6,1.0,14.093,9.918,6.231,13.214,14,0,11.675
+US,2026,rain-specific,rain,c6,1.25,8.54,8.462,5.656,11.149,15,0,11.675
+US,2026,rain-specific,rain,c12,0.5,31.768,-37.211,-47.328,-27.725,2,26,11.675
+US,2026,rain-specific,rain,c12,0.75,9.661,-31.731,-38.29,-25.091,1,29,11.675
+US,2026,rain-specific,rain,c12,1.0,2.46,0.091,-2.025,2.053,1,2,11.675
+US,2026,rain-specific,rain,c12,1.25,1.189,1.15,0.372,2.118,0,0,11.675
+US,2026,rain-specific,rain,c24,0.5,22.139,-42.973,-52.504,-33.395,2,28,11.675
+US,2026,rain-specific,rain,c24,0.75,5.542,-30.041,-36.106,-23.642,1,32,11.675
+US,2026,rain-specific,rain,c24,1.0,0.309,-0.793,-1.789,0.009,0,1,11.675
+US,2026,rain-specific,rain,c24,1.25,0.018,0.005,-0.052,0.066,0,0,11.675
+US,2026,rain-specific,rain,Iwaki Chuodai,0.5,55.082,-25.991,-36.224,-16.88,4,18,11.675
+US,2026,rain-specific,rain,Iwaki Chuodai,0.75,24.311,-46.701,-54.185,-39.515,2,31,11.675
+US,2026,rain-specific,rain,Iwaki Chuodai,1.0,12.625,-17.207,-22.429,-12.831,0,22,11.675
+US,2026,rain-specific,rain,Iwaki Chuodai,1.25,7.043,6.238,3.901,8.514,10,0,11.675
+US,2026,rain-specific,rain,Tamura gym,0.5,81.118,1.343,-2.364,4.703,8,5,11.675
+US,2026,rain-specific,rain,Tamura gym,0.75,70.576,6.531,2.016,10.383,9,1,11.675
+US,2026,rain-specific,rain,Tamura gym,1.0,61.176,42.605,37.591,47.19,34,0,11.675
+US,2026,rain-specific,rain,Tamura gym,1.25,47.444,45.371,38.828,51.444,34,0,11.675
+US,2026,rain-specific,rain,Kawauchi office,0.5,81.299,1.526,-2.197,4.874,8,6,11.675
+US,2026,rain-specific,rain,Kawauchi office,0.75,71.457,7.331,2.787,11.176,9,1,11.675
+US,2026,rain-specific,rain,Kawauchi office,1.0,62.493,43.873,38.861,48.468,34,0,11.675
+US,2026,rain-specific,rain,Kawauchi office,1.25,48.876,46.833,40.23,52.975,34,0,11.675
+US,2026,rain-specific,rain,Kawauchi clinic,0.5,76.619,-1.182,-5.833,3.005,6,4,11.675
+US,2026,rain-specific,rain,Kawauchi clinic,0.75,61.966,-0.339,-5.932,4.454,7,2,11.675
+US,2026,rain-specific,rain,Kawauchi clinic,1.0,46.091,27.885,21.605,33.647,27,0,11.675
+US,2026,rain-specific,rain,Kawauchi clinic,1.25,28.661,26.783,19.367,33.731,26,1,11.675
+US,2026,rain-specific,rain,Kawauchi Wariyama,0.5,67.99,-11.079,-17.578,-5.274,6,15,11.675
+US,2026,rain-specific,rain,Kawauchi Wariyama,0.75,46.609,-20.026,-26.496,-14.445,2,21,11.675
+US,2026,rain-specific,rain,Kawauchi Wariyama,1.0,30.471,7.935,2.115,13.032,12,6,11.675
+US,2026,rain-specific,rain,Kawauchi Wariyama,1.25,15.999,14.891,9.899,19.874,20,0,11.675
+US,2026,rain-specific,rain,Shirakawa,0.5,39.595,-36.667,-47.869,-26.245,2,25,11.675
+US,2026,rain-specific,rain,Shirakawa,0.75,11.692,-52.256,-59.806,-44.419,2,32,11.675
+US,2026,rain-specific,rain,Shirakawa,1.0,1.926,-16.333,-20.3,-12.738,0,28,11.675
+US,2026,rain-specific,rain,Shirakawa,1.25,0.367,0.196,-0.251,0.66,0,0,11.675
+US,2026,rain-specific,rain,Aizuwakamatsu,0.5,53.02,-27.948,-38.872,-18.217,1,19,11.675
+US,2026,rain-specific,rain,Aizuwakamatsu,0.75,22.809,-49.491,-57.337,-41.976,2,31,11.675
+US,2026,rain-specific,rain,Aizuwakamatsu,1.0,9.654,-22.344,-27.756,-17.748,0,27,11.675
+US,2026,rain-specific,rain,Aizuwakamatsu,1.25,4.566,3.922,2.134,5.644,6,0,11.675
+US,2026,rain-specific,rain,Minamiaizu,0.5,63.197,-13.848,-21.277,-7.306,6,17,11.675
+US,2026,rain-specific,rain,Minamiaizu,0.75,38.893,-20.478,-26.69,-14.966,2,22,11.675
+US,2026,rain-specific,rain,Minamiaizu,1.0,24.633,11.466,7.081,15.209,13,0,11.675
+US,2026,rain-specific,rain,Minamiaizu,1.25,14.343,13.968,10.123,17.613,25,0,11.675
+US,2026,rain-specific,rain,Iwaki,0.5,64.551,-16.147,-23.899,-9.255,7,18,11.675
+US,2026,rain-specific,rain,Iwaki,0.75,41.194,-27.378,-33.725,-21.675,2,28,11.675
+US,2026,rain-specific,rain,Iwaki,1.0,27.77,1.117,-3.781,5.339,4,6,11.675
+US,2026,rain-specific,rain,Iwaki,1.25,17.453,16.285,12.273,19.994,27,0,11.675
+US,2026,rain-specific,rain,Fukushima City,0.5,34.664,-36.939,-47.739,-27.007,2,25,11.675
+US,2026,rain-specific,rain,Fukushima City,0.75,8.256,-44.091,-50.952,-36.842,2,32,11.675
+US,2026,rain-specific,rain,Fukushima City,1.0,1.226,-8.814,-11.981,-6.123,0,25,11.675
+US,2026,rain-specific,rain,Fukushima City,1.25,0.288,0.147,-0.329,0.655,0,0,11.675
+US,2026,rain-specific,rain,Koriyama,0.5,57.584,-13.856,-24.304,-4.339,5,12,11.675
+US,2026,rain-specific,rain,Koriyama,0.75,20.791,-30.83,-39.365,-22.039,3,26,11.675
+US,2026,rain-specific,rain,Koriyama,1.0,7.051,-5.462,-11.404,0.95,2,18,11.675
+US,2026,rain-specific,rain,Koriyama,1.25,2.154,1.551,-0.1,3.796,2,1,11.675
+US,2026,rain-specific,dry,c1,0.5,45.092,-54.667,-67.106,-42.217,0,31,11.675
+US,2026,rain-specific,dry,c1,0.75,12.311,-86.33,-94.819,-75.987,0,32,11.675
+US,2026,rain-specific,dry,c1,1.0,1.12,-39.965,-44.177,-35.645,0,34,11.675
+US,2026,rain-specific,dry,c1,1.25,0.0,-0.683,-1.47,-0.115,0,4,11.675
+US,2026,rain-specific,dry,c3,0.5,35.402,-63.755,-75.499,-51.202,0,32,11.675
+US,2026,rain-specific,dry,c3,0.75,9.665,-86.667,-94.555,-77.002,0,33,11.675
+US,2026,rain-specific,dry,c3,1.0,0.159,-19.737,-22.326,-17.066,0,34,11.675
+US,2026,rain-specific,dry,c3,1.25,0.0,-0.167,-0.618,0.0,0,1,11.675
+US,2026,rain-specific,dry,c6,0.5,29.743,-68.118,-79.414,-55.816,0,31,11.675
+US,2026,rain-specific,dry,c6,0.75,8.538,-84.877,-92.423,-75.562,0,33,11.675
+US,2026,rain-specific,dry,c6,1.0,0.052,-10.197,-11.867,-8.467,0,32,11.675
+US,2026,rain-specific,dry,c6,1.25,0.0,-0.142,-0.518,0.0,0,1,11.675
+US,2026,rain-specific,dry,c12,0.5,23.904,-71.552,-82.103,-59.807,0,31,11.675
+US,2026,rain-specific,dry,c12,0.75,7.636,-80.226,-87.436,-71.276,0,33,11.675
+US,2026,rain-specific,dry,c12,1.0,0.013,-4.078,-5.172,-3.046,0,20,11.675
+US,2026,rain-specific,dry,c12,1.25,0.0,-0.051,-0.19,0.0,0,1,11.675
+US,2026,rain-specific,dry,c24,0.5,18.814,-72.309,-82.095,-61.248,1,31,11.675
+US,2026,rain-specific,dry,c24,0.75,6.76,-71.328,-78.198,-63.211,0,33,11.675
+US,2026,rain-specific,dry,c24,1.0,0.013,-1.228,-1.792,-0.739,0,1,11.675
+US,2026,rain-specific,dry,c24,1.25,0.0,-0.013,-0.063,0.0,0,0,11.675
+US,2026,rain-specific,dry,Iwaki Chuodai,0.5,43.449,-52.469,-64.74,-40.187,2,29,11.675
+US,2026,rain-specific,dry,Iwaki Chuodai,0.75,11.734,-82.072,-90.273,-72.056,2,32,11.675
+US,2026,rain-specific,dry,Iwaki Chuodai,1.0,1.6,-37.582,-41.324,-33.67,0,34,11.675
+US,2026,rain-specific,dry,Iwaki Chuodai,1.25,0.259,-0.077,-0.6,0.359,1,1,11.675
+US,2026,rain-specific,dry,Tamura gym,0.5,45.549,-51.133,-63.069,-39.148,1,28,11.675
+US,2026,rain-specific,dry,Tamura gym,0.75,13.937,-81.252,-89.711,-70.967,0,32,11.675
+US,2026,rain-specific,dry,Tamura gym,1.0,2.997,-37.579,-41.486,-33.494,0,34,11.675
+US,2026,rain-specific,dry,Tamura gym,1.25,1.302,0.093,-0.654,0.685,3,1,11.675
+US,2026,rain-specific,dry,Kawauchi office,0.5,45.639,-51.082,-62.988,-39.096,1,28,11.675
+US,2026,rain-specific,dry,Kawauchi office,0.75,13.935,-81.243,-89.701,-70.994,0,32,11.675
+US,2026,rain-specific,dry,Kawauchi office,1.0,3.005,-37.598,-41.49,-33.5,0,34,11.675
+US,2026,rain-specific,dry,Kawauchi office,1.25,1.239,0.029,-0.692,0.622,2,1,11.675
+US,2026,rain-specific,dry,Kawauchi clinic,0.5,44.804,-51.528,-63.508,-39.545,1,29,11.675
+US,2026,rain-specific,dry,Kawauchi clinic,0.75,13.281,-81.111,-89.535,-70.842,0,32,11.675
+US,2026,rain-specific,dry,Kawauchi clinic,1.0,2.176,-38.1,-42.003,-34.01,0,34,11.675
+US,2026,rain-specific,dry,Kawauchi clinic,1.25,0.345,-0.804,-1.491,-0.29,1,2,11.675
+US,2026,rain-specific,dry,Kawauchi Wariyama,0.5,44.728,-51.124,-63.224,-39.01,1,28,11.675
+US,2026,rain-specific,dry,Kawauchi Wariyama,0.75,12.729,-81.114,-89.26,-71.194,0,32,11.675
+US,2026,rain-specific,dry,Kawauchi Wariyama,1.0,2.232,-38.104,-41.849,-34.176,0,34,11.675
+US,2026,rain-specific,dry,Kawauchi Wariyama,1.25,0.476,-0.402,-0.974,0.102,1,1,11.675
+US,2026,rain-specific,dry,Shirakawa,0.5,32.167,-61.651,-72.967,-49.544,0,31,11.675
+US,2026,rain-specific,dry,Shirakawa,0.75,8.687,-80.127,-87.762,-70.796,1,32,11.675
+US,2026,rain-specific,dry,Shirakawa,1.0,0.354,-20.004,-22.795,-17.188,0,34,11.675
+US,2026,rain-specific,dry,Shirakawa,1.25,0.011,-0.079,-0.338,0.039,0,1,11.675
+US,2026,rain-specific,dry,Aizuwakamatsu,0.5,43.22,-52.214,-64.534,-39.937,2,30,11.675
+US,2026,rain-specific,dry,Aizuwakamatsu,0.75,11.69,-81.582,-89.524,-71.815,0,32,11.675
+US,2026,rain-specific,dry,Aizuwakamatsu,1.0,1.742,-36.596,-40.349,-32.683,0,34,11.675
+US,2026,rain-specific,dry,Aizuwakamatsu,1.25,0.37,0.014,-0.503,0.523,1,1,11.675
+US,2026,rain-specific,dry,Minamiaizu,0.5,39.27,-57.038,-69.021,-44.631,1,29,11.675
+US,2026,rain-specific,dry,Minamiaizu,0.75,10.846,-83.035,-90.814,-73.38,0,32,11.675
+US,2026,rain-specific,dry,Minamiaizu,1.0,1.095,-28.16,-31.253,-24.969,0,34,11.675
+US,2026,rain-specific,dry,Minamiaizu,1.25,0.357,0.092,-0.369,0.422,0,1,11.675
+US,2026,rain-specific,dry,Iwaki,0.5,45.054,-51.497,-63.659,-39.29,1,29,11.675
+US,2026,rain-specific,dry,Iwaki,0.75,12.781,-81.889,-90.22,-71.788,0,32,11.675
+US,2026,rain-specific,dry,Iwaki,1.0,2.128,-37.798,-41.808,-33.444,0,34,11.675
+US,2026,rain-specific,dry,Iwaki,1.25,0.534,-0.412,-1.025,0.128,0,2,11.675
+US,2026,rain-specific,dry,Fukushima City,0.5,29.982,-62.636,-73.675,-50.722,1,31,11.675
+US,2026,rain-specific,dry,Fukushima City,0.75,8.334,-77.861,-85.089,-68.959,0,33,11.675
+US,2026,rain-specific,dry,Fukushima City,1.0,0.366,-19.001,-21.701,-16.26,0,34,11.675
+US,2026,rain-specific,dry,Fukushima City,1.25,0.0,-0.09,-0.345,0.0,0,1,11.675
+US,2026,rain-specific,dry,Koriyama,0.5,40.603,-53.765,-65.759,-41.687,2,29,11.675
+US,2026,rain-specific,dry,Koriyama,0.75,10.348,-80.445,-88.328,-70.712,0,32,11.675
+US,2026,rain-specific,dry,Koriyama,1.0,0.873,-35.856,-39.736,-31.812,0,34,11.675
+US,2026,rain-specific,dry,Koriyama,1.25,0.0,-0.276,-0.75,0.0,0,2,11.675
+US,2026,"rain-specific, half",rain,c1,0.5,87.294,3.2,-2.448,6.687,26,2,12.803
+US,2026,"rain-specific, half",rain,c1,0.75,74.364,9.935,3.69,14.752,31,2,12.803
+US,2026,"rain-specific, half",rain,c1,1.0,43.404,26.142,19.718,32.209,31,1,12.803
+US,2026,"rain-specific, half",rain,c1,1.25,8.748,6.188,2.651,10.576,11,0,12.803
+US,2026,"rain-specific, half",rain,c3,0.5,70.08,-5.305,-12.316,-0.122,6,11,12.803
+US,2026,"rain-specific, half",rain,c3,0.75,39.452,-11.584,-16.278,-7.583,1,20,12.803
+US,2026,"rain-specific, half",rain,c3,1.0,13.54,6.61,3.49,9.832,13,2,12.803
+US,2026,"rain-specific, half",rain,c3,1.25,1.753,1.612,0.325,3.33,3,0,12.803
+US,2026,"rain-specific, half",rain,c6,0.5,57.201,-15.153,-24.344,-7.68,2,12,12.803
+US,2026,"rain-specific, half",rain,c6,0.75,18.926,-26.913,-32.322,-21.733,0,31,12.803
+US,2026,"rain-specific, half",rain,c6,1.0,4.25,0.076,-1.733,1.873,1,4,12.803
+US,2026,"rain-specific, half",rain,c6,1.25,0.437,0.359,-0.083,1.014,0,0,12.803
+US,2026,"rain-specific, half",rain,c12,0.5,47.281,-21.698,-32.195,-12.529,2,15,12.803
+US,2026,"rain-specific, half",rain,c12,0.75,10.29,-31.101,-36.843,-25.568,0,31,12.803
+US,2026,"rain-specific, half",rain,c12,1.0,1.403,-0.966,-2.11,0.001,0,2,12.803
+US,2026,"rain-specific, half",rain,c12,1.25,0.035,-0.003,-0.149,0.126,0,0,12.803
+US,2026,"rain-specific, half",rain,c24,0.5,39.013,-26.098,-36.652,-16.473,0,19,12.803
+US,2026,"rain-specific, half",rain,c24,0.75,6.347,-29.236,-35.025,-23.869,0,31,12.803
+US,2026,"rain-specific, half",rain,c24,1.0,0.449,-0.653,-1.518,0.129,0,1,12.803
+US,2026,"rain-specific, half",rain,c24,1.25,0.035,0.022,-0.043,0.136,0,0,12.803
+US,2026,"rain-specific, half",rain,Iwaki Chuodai,0.5,68.65,-12.423,-20.805,-5.592,1,12,12.803
+US,2026,"rain-specific, half",rain,Iwaki Chuodai,0.75,30.22,-40.792,-48.661,-33.383,0,31,12.803
+US,2026,"rain-specific, half",rain,Iwaki Chuodai,1.0,10.142,-19.689,-24.678,-14.999,1,28,12.803
+US,2026,"rain-specific, half",rain,Iwaki Chuodai,1.25,2.934,2.129,0.046,4.756,3,0,12.803
+US,2026,"rain-specific, half",rain,Tamura gym,0.5,77.929,-1.847,-7.054,1.812,7,6,12.803
+US,2026,"rain-specific, half",rain,Tamura gym,0.75,59.329,-4.716,-8.76,-1.605,3,7,12.803
+US,2026,"rain-specific, half",rain,Tamura gym,1.0,33.33,14.76,10.682,18.99,28,1,12.803
+US,2026,"rain-specific, half",rain,Tamura gym,1.25,7.165,5.091,2.203,8.572,10,1,12.803
+US,2026,"rain-specific, half",rain,Kawauchi office,0.5,78.1,-1.672,-6.945,2.029,7,6,12.803
+US,2026,"rain-specific, half",rain,Kawauchi office,0.75,59.39,-4.737,-8.839,-1.678,2,6,12.803
+US,2026,"rain-specific, half",rain,Kawauchi office,1.0,33.37,14.75,10.652,18.992,28,1,12.803
+US,2026,"rain-specific, half",rain,Kawauchi office,1.25,7.19,5.147,2.233,8.629,10,1,12.803
+US,2026,"rain-specific, half",rain,Kawauchi clinic,0.5,76.138,-1.663,-6.887,2.099,5,6,12.803
+US,2026,"rain-specific, half",rain,Kawauchi clinic,0.75,56.412,-5.893,-10.393,-2.563,2,11,12.803
+US,2026,"rain-specific, half",rain,Kawauchi clinic,1.0,30.013,11.807,8.215,15.267,25,2,12.803
+US,2026,"rain-specific, half",rain,Kawauchi clinic,1.25,5.943,4.065,1.321,7.501,8,0,12.803
+US,2026,"rain-specific, half",rain,Kawauchi Wariyama,0.5,73.12,-5.948,-11.75,-1.425,3,10,12.803
+US,2026,"rain-specific, half",rain,Kawauchi Wariyama,0.75,46.464,-20.17,-25.056,-15.887,1,30,12.803
+US,2026,"rain-specific, half",rain,Kawauchi Wariyama,1.0,22.273,-0.263,-3.126,2.368,2,10,12.803
+US,2026,"rain-specific, half",rain,Kawauchi Wariyama,1.25,4.49,3.382,1.113,6.085,6,1,12.803
+US,2026,"rain-specific, half",rain,Shirakawa,0.5,57.263,-18.999,-29.169,-10.166,2,14,12.803
+US,2026,"rain-specific, half",rain,Shirakawa,0.75,16.669,-47.279,-55.28,-39.715,0,33,12.803
+US,2026,"rain-specific, half",rain,Shirakawa,1.0,3.358,-14.9,-19.004,-10.843,1,29,12.803
+US,2026,"rain-specific, half",rain,Shirakawa,1.25,0.951,0.78,-0.387,2.871,1,0,12.803
+US,2026,"rain-specific, half",rain,Aizuwakamatsu,0.5,68.962,-12.006,-20.695,-4.967,2,11,12.803
+US,2026,"rain-specific, half",rain,Aizuwakamatsu,0.75,29.331,-42.969,-51.206,-35.116,0,33,12.803
+US,2026,"rain-specific, half",rain,Aizuwakamatsu,1.0,10.258,-21.739,-27.176,-16.579,2,31,12.803
+US,2026,"rain-specific, half",rain,Aizuwakamatsu,1.25,3.067,2.424,0.062,5.982,3,1,12.803
+US,2026,"rain-specific, half",rain,Minamiaizu,0.5,69.038,-8.008,-14.653,-2.516,4,12,12.803
+US,2026,"rain-specific, half",rain,Minamiaizu,0.75,37.481,-21.89,-26.956,-17.179,1,28,12.803
+US,2026,"rain-specific, half",rain,Minamiaizu,1.0,12.566,-0.601,-2.959,1.584,2,8,12.803
+US,2026,"rain-specific, half",rain,Minamiaizu,1.25,2.463,2.088,0.528,4.006,5,0,12.803
+US,2026,"rain-specific, half",rain,Iwaki,0.5,71.715,-8.983,-15.741,-3.515,4,12,12.803
+US,2026,"rain-specific, half",rain,Iwaki,0.75,39.66,-28.912,-34.812,-23.421,1,30,12.803
+US,2026,"rain-specific, half",rain,Iwaki,1.0,17.909,-8.744,-12.243,-5.731,1,17,12.803
+US,2026,"rain-specific, half",rain,Iwaki,1.25,3.984,2.817,0.643,5.341,5,2,12.803
+US,2026,"rain-specific, half",rain,Fukushima City,0.5,50.759,-20.843,-30.833,-12.121,1,14,12.803
+US,2026,"rain-specific, half",rain,Fukushima City,0.75,14.575,-37.772,-44.509,-31.286,0,31,12.803
+US,2026,"rain-specific, half",rain,Fukushima City,1.0,2.032,-8.007,-10.845,-5.49,0,25,12.803
+US,2026,"rain-specific, half",rain,Fukushima City,1.25,0.46,0.318,-0.315,1.049,2,0,12.803
+US,2026,"rain-specific, half",rain,Koriyama,0.5,64.543,-6.896,-14.832,-0.617,5,7,12.803
+US,2026,"rain-specific, half",rain,Koriyama,0.75,33.967,-17.653,-26.025,-10.023,3,17,12.803
+US,2026,"rain-specific, half",rain,Koriyama,1.0,7.13,-5.383,-8.625,-2.456,3,15,12.803
+US,2026,"rain-specific, half",rain,Koriyama,1.25,0.749,0.147,-0.45,1.126,0,0,12.803
+US,2026,"rain-specific, half",dry,c1,0.5,76.811,-22.948,-34.461,-12.861,0,22,12.803
+US,2026,"rain-specific, half",dry,c1,0.75,25.312,-73.329,-84.818,-60.414,0,32,12.803
+US,2026,"rain-specific, half",dry,c1,1.0,9.119,-31.965,-40.167,-21.536,2,32,12.803
+US,2026,"rain-specific, half",dry,c1,1.25,5.514,4.831,-0.964,13.292,2,4,12.803
+US,2026,"rain-specific, half",dry,c3,0.5,70.16,-28.997,-41.311,-17.768,0,23,12.803
+US,2026,"rain-specific, half",dry,c3,0.75,19.263,-77.069,-87.356,-65.226,0,32,12.803
+US,2026,"rain-specific, half",dry,c3,1.0,6.639,-13.256,-20.289,-3.891,2,32,12.803
+US,2026,"rain-specific, half",dry,c3,1.25,5.012,4.845,-0.335,12.487,2,1,12.803
+US,2026,"rain-specific, half",dry,c6,0.5,65.019,-32.842,-45.145,-21.277,0,24,12.803
+US,2026,"rain-specific, half",dry,c6,0.75,15.924,-77.491,-86.817,-66.448,0,32,12.803
+US,2026,"rain-specific, half",dry,c6,1.0,5.758,-4.491,-10.726,4.193,2,30,12.803
+US,2026,"rain-specific, half",dry,c6,1.25,4.286,4.144,-0.283,10.699,2,1,12.803
+US,2026,"rain-specific, half",dry,c12,0.5,57.9,-37.556,-50.017,-25.68,0,27,12.803
+US,2026,"rain-specific, half",dry,c12,0.75,12.319,-75.543,-83.925,-65.369,0,32,12.803
+US,2026,"rain-specific, half",dry,c12,1.0,4.99,0.899,-4.51,8.647,2,20,12.803
+US,2026,"rain-specific, half",dry,c12,1.25,3.526,3.475,-0.103,8.877,2,1,12.803
+US,2026,"rain-specific, half",dry,c24,0.5,49.504,-41.619,-53.747,-29.826,0,29,12.803
+US,2026,"rain-specific, half",dry,c24,0.75,9.278,-68.81,-76.356,-60.109,0,32,12.803
+US,2026,"rain-specific, half",dry,c24,1.0,4.307,3.067,-1.461,9.894,2,1,12.803
+US,2026,"rain-specific, half",dry,c24,1.25,2.296,2.283,-0.028,5.906,2,0,12.803
+US,2026,"rain-specific, half",dry,Iwaki Chuodai,0.5,73.614,-22.304,-33.183,-12.57,0,21,12.803
+US,2026,"rain-specific, half",dry,Iwaki Chuodai,0.75,24.466,-69.341,-80.276,-57.036,0,33,12.803
+US,2026,"rain-specific, half",dry,Iwaki Chuodai,1.0,7.932,-31.25,-38.684,-21.557,2,32,12.803
+US,2026,"rain-specific, half",dry,Iwaki Chuodai,1.25,4.832,4.497,-0.468,11.904,2,2,12.803
+US,2026,"rain-specific, half",dry,Tamura gym,0.5,75.358,-21.324,-32.168,-11.759,0,18,12.803
+US,2026,"rain-specific, half",dry,Tamura gym,0.75,25.699,-69.49,-80.477,-57.143,0,32,12.803
+US,2026,"rain-specific, half",dry,Tamura gym,1.0,9.984,-30.592,-37.849,-21.297,2,32,12.803
+US,2026,"rain-specific, half",dry,Tamura gym,1.25,5.929,4.719,-0.827,12.821,2,3,12.803
+US,2026,"rain-specific, half",dry,Kawauchi office,0.5,75.383,-21.338,-32.233,-11.723,0,18,12.803
+US,2026,"rain-specific, half",dry,Kawauchi office,0.75,25.74,-69.438,-80.429,-57.076,0,32,12.803
+US,2026,"rain-specific, half",dry,Kawauchi office,1.0,10.008,-30.595,-37.895,-21.246,2,32,12.803
+US,2026,"rain-specific, half",dry,Kawauchi office,1.25,5.949,4.739,-0.823,12.835,2,3,12.803
+US,2026,"rain-specific, half",dry,Kawauchi clinic,0.5,74.724,-21.608,-32.322,-12.148,0,20,12.803
+US,2026,"rain-specific, half",dry,Kawauchi clinic,0.75,25.295,-69.097,-79.943,-56.768,0,32,12.803
+US,2026,"rain-specific, half",dry,Kawauchi clinic,1.0,9.465,-30.81,-38.043,-21.539,2,32,12.803
+US,2026,"rain-specific, half",dry,Kawauchi clinic,1.25,5.498,4.348,-1.055,12.237,2,3,12.803
+US,2026,"rain-specific, half",dry,Kawauchi Wariyama,0.5,73.955,-21.897,-32.545,-12.535,0,21,12.803
+US,2026,"rain-specific, half",dry,Kawauchi Wariyama,0.75,25.318,-68.525,-79.262,-56.377,0,33,12.803
+US,2026,"rain-specific, half",dry,Kawauchi Wariyama,1.0,8.737,-31.6,-38.833,-22.585,2,32,12.803
+US,2026,"rain-specific, half",dry,Kawauchi Wariyama,1.25,5.05,4.171,-0.872,11.578,2,3,12.803
+US,2026,"rain-specific, half",dry,Shirakawa,0.5,65.825,-27.993,-39.631,-17.34,0,24,12.803
+US,2026,"rain-specific, half",dry,Shirakawa,0.75,17.502,-71.312,-80.526,-60.428,0,33,12.803
+US,2026,"rain-specific, half",dry,Shirakawa,1.0,5.562,-14.797,-20.952,-6.656,2,32,12.803
+US,2026,"rain-specific, half",dry,Shirakawa,1.25,4.209,4.119,-0.154,10.677,2,0,12.803
+US,2026,"rain-specific, half",dry,Aizuwakamatsu,0.5,73.435,-21.999,-32.735,-12.446,0,21,12.803
+US,2026,"rain-specific, half",dry,Aizuwakamatsu,0.75,23.989,-69.282,-79.942,-57.117,0,32,12.803
+US,2026,"rain-specific, half",dry,Aizuwakamatsu,1.0,7.877,-30.461,-37.635,-21.28,2,32,12.803
+US,2026,"rain-specific, half",dry,Aizuwakamatsu,1.25,4.535,4.179,-0.449,11.006,2,1,12.803
+US,2026,"rain-specific, half",dry,Minamiaizu,0.5,71.046,-25.262,-36.705,-14.925,0,20,12.803
+US,2026,"rain-specific, half",dry,Minamiaizu,0.75,21.858,-72.023,-82.366,-60.11,0,33,12.803
+US,2026,"rain-specific, half",dry,Minamiaizu,1.0,7.246,-22.009,-29.049,-12.883,2,32,12.803
+US,2026,"rain-specific, half",dry,Minamiaizu,1.25,5.017,4.752,-0.392,12.342,2,1,12.803
+US,2026,"rain-specific, half",dry,Iwaki,0.5,75.191,-21.359,-31.986,-11.883,0,18,12.803
+US,2026,"rain-specific, half",dry,Iwaki,0.75,25.406,-69.264,-80.108,-56.928,0,32,12.803
+US,2026,"rain-specific, half",dry,Iwaki,1.0,8.821,-31.105,-38.817,-21.584,2,32,12.803
+US,2026,"rain-specific, half",dry,Iwaki,1.25,5.119,4.173,-1.004,11.76,2,3,12.803
+US,2026,"rain-specific, half",dry,Fukushima City,0.5,62.706,-29.913,-41.442,-19.065,0,23,12.803
+US,2026,"rain-specific, half",dry,Fukushima City,0.75,15.919,-70.276,-78.806,-60.107,0,33,12.803
+US,2026,"rain-specific, half",dry,Fukushima City,1.0,5.341,-14.027,-19.837,-6.294,2,32,12.803
+US,2026,"rain-specific, half",dry,Fukushima City,1.25,3.952,3.862,-0.18,10.127,2,1,12.803
+US,2026,"rain-specific, half",dry,Koriyama,0.5,70.374,-23.994,-35.004,-14.174,0,21,12.803
+US,2026,"rain-specific, half",dry,Koriyama,0.75,22.48,-68.314,-78.709,-56.585,0,34,12.803
+US,2026,"rain-specific, half",dry,Koriyama,1.0,7.156,-29.573,-36.773,-20.389,2,32,12.803
+US,2026,"rain-specific, half",dry,Koriyama,1.25,4.447,4.172,-0.421,11.114,2,2,12.803
+US,2026,correction,rain,c1,0.5,84.151,0.057,-2.419,2.005,5,6,10.879
+US,2026,correction,rain,c1,0.75,53.935,-10.493,-16.307,-5.124,4,15,10.879
+US,2026,correction,rain,c1,1.0,17.234,-0.028,-2.57,2.826,6,7,10.879
+US,2026,correction,rain,c1,1.25,3.229,0.669,0.215,1.238,2,0,10.879
+US,2026,correction,rain,c3,0.5,76.393,1.009,-2.209,3.731,8,5,10.879
+US,2026,correction,rain,c3,0.75,36.915,-14.121,-20.7,-7.631,4,17,10.879
+US,2026,correction,rain,c3,1.0,5.237,-1.693,-3.403,0.125,3,5,10.879
+US,2026,correction,rain,c3,1.25,0.077,-0.064,-0.288,0.129,0,0,10.879
+US,2026,correction,rain,c6,0.5,71.698,-0.656,-4.29,2.48,4,6,10.879
+US,2026,correction,rain,c6,0.75,26.051,-19.788,-26.617,-13.112,3,24,10.879
+US,2026,correction,rain,c6,1.0,2.093,-2.081,-3.342,-0.86,0,4,10.879
+US,2026,correction,rain,c6,1.25,0.0,-0.077,-0.3,0.0,0,0,10.879
+US,2026,correction,rain,c12,0.5,66.703,-2.276,-6.743,1.543,5,6,10.879
+US,2026,correction,rain,c12,0.75,19.408,-21.983,-28.274,-15.668,2,28,10.879
+US,2026,correction,rain,c12,1.0,0.779,-1.59,-2.679,-0.734,0,2,10.879
+US,2026,correction,rain,c12,1.25,0.0,-0.039,-0.177,0.0,0,0,10.879
+US,2026,correction,rain,c24,0.5,60.391,-4.72,-9.972,-0.119,3,8,10.879
+US,2026,correction,rain,c24,0.75,14.377,-21.206,-26.906,-15.323,2,28,10.879
+US,2026,correction,rain,c24,1.0,0.081,-1.02,-1.948,-0.33,0,1,10.879
+US,2026,correction,rain,c24,1.25,0.0,-0.013,-0.059,0.0,0,0,10.879
+US,2026,correction,rain,Iwaki Chuodai,0.5,81.571,0.498,-2.119,2.83,6,4,10.879
+US,2026,correction,rain,Iwaki Chuodai,0.75,42.251,-28.76,-37.808,-20.171,1,25,10.879
+US,2026,correction,rain,Iwaki Chuodai,1.0,8.326,-21.505,-25.132,-17.831,1,33,10.879
+US,2026,correction,rain,Iwaki Chuodai,1.25,0.2,-0.605,-1.341,-0.09,0,3,10.879
+US,2026,correction,rain,Tamura gym,0.5,81.74,1.964,-0.495,4.153,9,3,10.879
+US,2026,correction,rain,Tamura gym,0.75,51.685,-12.36,-18.592,-6.527,4,16,10.879
+US,2026,correction,rain,Tamura gym,1.0,16.022,-2.548,-5.099,0.211,4,12,10.879
+US,2026,correction,rain,Tamura gym,1.25,2.533,0.459,-0.102,1.015,1,0,10.879
+US,2026,correction,rain,Kawauchi office,0.5,81.889,2.117,-0.42,4.354,10,4,10.879
+US,2026,correction,rain,Kawauchi office,0.75,51.721,-12.405,-18.634,-6.59,4,16,10.879
+US,2026,correction,rain,Kawauchi office,1.0,16.069,-2.551,-5.096,0.212,4,12,10.879
+US,2026,correction,rain,Kawauchi office,1.25,2.554,0.511,0.009,1.045,1,0,10.879
+US,2026,correction,rain,Kawauchi clinic,0.5,79.655,1.853,-0.698,4.039,8,3,10.879
+US,2026,correction,rain,Kawauchi clinic,0.75,50.794,-11.511,-17.83,-5.693,5,16,10.879
+US,2026,correction,rain,Kawauchi clinic,1.0,15.674,-2.533,-5.087,0.223,4,14,10.879
+US,2026,correction,rain,Kawauchi clinic,1.25,2.34,0.462,-0.046,1.004,1,0,10.879
+US,2026,correction,rain,Kawauchi Wariyama,0.5,80.779,1.711,-0.832,3.837,8,2,10.879
+US,2026,correction,rain,Kawauchi Wariyama,0.75,48.058,-18.577,-26.202,-11.487,4,18,10.879
+US,2026,correction,rain,Kawauchi Wariyama,1.0,12.658,-9.879,-12.807,-6.909,2,25,10.879
+US,2026,correction,rain,Kawauchi Wariyama,1.25,1.005,-0.103,-0.702,0.37,1,1,10.879
+US,2026,correction,rain,Shirakawa,0.5,75.713,-0.549,-4.008,2.453,3,4,10.879
+US,2026,correction,rain,Shirakawa,0.75,28.716,-35.232,-44.104,-26.535,0,26,10.879
+US,2026,correction,rain,Shirakawa,1.0,3.442,-14.816,-18.037,-11.542,1,30,10.879
+US,2026,correction,rain,Shirakawa,1.25,0.013,-0.158,-0.602,0.0,0,0,10.879
+US,2026,correction,rain,Aizuwakamatsu,0.5,81.52,0.552,-2.235,2.902,5,2,10.879
+US,2026,correction,rain,Aizuwakamatsu,0.75,42.081,-30.219,-39.794,-21.169,2,25,10.879
+US,2026,correction,rain,Aizuwakamatsu,1.0,8.404,-23.593,-27.603,-19.61,1,34,10.879
+US,2026,correction,rain,Aizuwakamatsu,1.25,0.2,-0.444,-1.107,0.01,0,0,10.879
+US,2026,correction,rain,Minamiaizu,0.5,78.597,1.551,-1.401,4.115,11,3,10.879
+US,2026,correction,rain,Minamiaizu,0.75,42.564,-16.806,-23.939,-10.154,4,17,10.879
+US,2026,correction,rain,Minamiaizu,1.0,8.422,-4.745,-6.994,-2.443,3,19,10.879
+US,2026,correction,rain,Minamiaizu,1.25,0.279,-0.096,-0.564,0.231,0,0,10.879
+US,2026,correction,rain,Iwaki,0.5,82.022,1.324,-1.241,3.587,9,3,10.879
+US,2026,correction,rain,Iwaki,0.75,45.396,-23.176,-31.38,-15.392,3,22,10.879
+US,2026,correction,rain,Iwaki,1.0,10.697,-15.956,-19.23,-12.739,1,32,10.879
+US,2026,correction,rain,Iwaki,1.25,0.642,-0.526,-1.252,-0.025,0,3,10.879
+US,2026,correction,rain,Fukushima City,0.5,70.428,-1.175,-5.104,1.992,3,5,10.879
+US,2026,correction,rain,Fukushima City,0.75,27.282,-25.064,-32.399,-17.709,2,24,10.879
+US,2026,correction,rain,Fukushima City,1.0,2.879,-7.16,-8.921,-5.463,1,28,10.879
+US,2026,correction,rain,Fukushima City,1.25,0.0,-0.142,-0.567,0.0,0,0,10.879
+US,2026,correction,rain,Koriyama,0.5,72.4,0.96,-2.312,3.841,4,3,10.879
+US,2026,correction,rain,Koriyama,0.75,42.719,-8.902,-14.861,-3.681,3,13,10.879
+US,2026,correction,rain,Koriyama,1.0,10.673,-1.84,-4.477,1.123,4,14,10.879
+US,2026,correction,rain,Koriyama,1.25,0.491,-0.112,-0.431,0.213,1,0,10.879
+US,2026,correction,dry,c1,0.5,96.894,-2.865,-5.026,-1.079,0,9,10.879
+US,2026,correction,dry,c1,0.75,39.68,-58.961,-71.201,-45.973,0,32,10.879
+US,2026,correction,dry,c1,1.0,4.259,-36.825,-41.002,-32.377,1,34,10.879
+US,2026,correction,dry,c1,1.25,0.059,-0.624,-1.327,-0.104,0,4,10.879
+US,2026,correction,dry,c3,0.5,94.361,-4.796,-8.22,-2.01,0,12,10.879
+US,2026,correction,dry,c3,0.75,29.467,-66.865,-78.349,-54.561,0,32,10.879
+US,2026,correction,dry,c3,1.0,1.065,-18.831,-21.452,-16.183,1,34,10.879
+US,2026,correction,dry,c3,1.25,0.0,-0.167,-0.618,0.0,0,1,10.879
+US,2026,correction,dry,c6,0.5,91.369,-6.492,-11.028,-2.84,0,15,10.879
+US,2026,correction,dry,c6,0.75,24.095,-69.321,-80.077,-57.761,0,33,10.879
+US,2026,correction,dry,c6,1.0,0.452,-9.797,-11.509,-8.043,0,32,10.879
+US,2026,correction,dry,c6,1.25,0.0,-0.142,-0.518,0.0,0,1,10.879
+US,2026,correction,dry,c12,0.5,86.005,-9.451,-15.066,-4.733,0,18,10.879
+US,2026,correction,dry,c12,0.75,18.451,-69.411,-78.827,-59.008,0,33,10.879
+US,2026,correction,dry,c12,1.0,0.118,-3.973,-5.029,-2.956,0,20,10.879
+US,2026,correction,dry,c12,1.25,0.0,-0.051,-0.19,0.0,0,1,10.879
+US,2026,correction,dry,c24,0.5,77.677,-13.446,-20.097,-7.776,0,22,10.879
+US,2026,correction,dry,c24,0.75,13.322,-64.766,-72.872,-55.684,0,33,10.879
+US,2026,correction,dry,c24,1.0,0.039,-1.202,-1.758,-0.729,0,1,10.879
+US,2026,correction,dry,c24,1.25,0.0,-0.013,-0.063,0.0,0,0,10.879
+US,2026,correction,dry,Iwaki Chuodai,0.5,93.259,-2.659,-5.018,-0.744,0,7,10.879
+US,2026,correction,dry,Iwaki Chuodai,0.75,37.514,-56.292,-68.19,-43.664,0,32,10.879
+US,2026,correction,dry,Iwaki Chuodai,1.0,3.512,-35.67,-39.566,-31.377,1,34,10.879
+US,2026,correction,dry,Iwaki Chuodai,1.25,0.0,-0.336,-0.805,-0.056,0,2,10.879
+US,2026,correction,dry,Tamura gym,0.5,94.279,-2.403,-4.482,-0.612,1,6,10.879
+US,2026,correction,dry,Tamura gym,0.75,39.5,-55.689,-67.547,-43.122,0,31,10.879
+US,2026,correction,dry,Tamura gym,1.0,5.061,-35.515,-39.62,-31.039,1,34,10.879
+US,2026,correction,dry,Tamura gym,1.25,0.623,-0.586,-1.29,-0.099,0,3,10.879
+US,2026,correction,dry,Kawauchi office,0.5,94.404,-2.318,-4.401,-0.558,1,6,10.879
+US,2026,correction,dry,Kawauchi office,0.75,39.597,-55.581,-67.464,-43.083,0,31,10.879
+US,2026,correction,dry,Kawauchi office,1.0,5.077,-35.525,-39.645,-31.052,1,34,10.879
+US,2026,correction,dry,Kawauchi office,1.25,0.623,-0.586,-1.29,-0.099,0,3,10.879
+US,2026,correction,dry,Kawauchi clinic,0.5,93.511,-2.821,-4.825,-1.124,0,7,10.879
+US,2026,correction,dry,Kawauchi clinic,0.75,39.073,-55.319,-67.011,-43.028,0,31,10.879
+US,2026,correction,dry,Kawauchi clinic,1.0,4.99,-35.285,-39.35,-30.833,1,34,10.879
+US,2026,correction,dry,Kawauchi clinic,1.25,0.516,-0.633,-1.271,-0.168,0,3,10.879
+US,2026,correction,dry,Kawauchi Wariyama,0.5,93.101,-2.751,-4.772,-1.021,0,7,10.879
+US,2026,correction,dry,Kawauchi Wariyama,0.75,38.778,-55.065,-66.773,-42.769,0,32,10.879
+US,2026,correction,dry,Kawauchi Wariyama,1.0,4.608,-35.729,-39.509,-31.796,1,34,10.879
+US,2026,correction,dry,Kawauchi Wariyama,1.25,0.173,-0.706,-1.264,-0.307,0,4,10.879
+US,2026,correction,dry,Shirakawa,0.5,88.979,-4.84,-8.295,-2.076,0,12,10.879
+US,2026,correction,dry,Shirakawa,0.75,27.493,-61.321,-72.159,-49.76,0,32,10.879
+US,2026,correction,dry,Shirakawa,1.0,1.052,-19.307,-22.176,-16.3,1,34,10.879
+US,2026,correction,dry,Shirakawa,1.25,0.013,-0.077,-0.305,0.0,0,0,10.879
+US,2026,correction,dry,Aizuwakamatsu,0.5,92.714,-2.721,-5.045,-0.835,0,9,10.879
+US,2026,correction,dry,Aizuwakamatsu,0.75,37.541,-55.73,-67.618,-43.403,0,32,10.879
+US,2026,correction,dry,Aizuwakamatsu,1.0,3.494,-34.844,-38.729,-30.648,1,34,10.879
+US,2026,correction,dry,Aizuwakamatsu,1.25,0.046,-0.31,-0.743,-0.041,0,1,10.879
+US,2026,correction,dry,Minamiaizu,0.5,93.02,-3.289,-5.833,-1.169,0,6,10.879
+US,2026,correction,dry,Minamiaizu,0.75,33.597,-60.284,-71.89,-47.888,0,32,10.879
+US,2026,correction,dry,Minamiaizu,1.0,2.086,-27.169,-30.341,-23.701,1,34,10.879
+US,2026,correction,dry,Minamiaizu,1.25,0.04,-0.225,-0.674,0.0,0,1,10.879
+US,2026,correction,dry,Iwaki,0.5,93.958,-2.592,-5.057,-0.69,0,5,10.879
+US,2026,correction,dry,Iwaki,0.75,39.508,-55.162,-67.197,-42.631,0,30,10.879
+US,2026,correction,dry,Iwaki,1.0,4.541,-35.385,-39.557,-30.999,1,34,10.879
+US,2026,correction,dry,Iwaki,1.25,0.145,-0.802,-1.349,-0.352,0,3,10.879
+US,2026,correction,dry,Fukushima City,0.5,86.851,-5.768,-9.616,-2.628,0,13,10.879
+US,2026,correction,dry,Fukushima City,0.75,25.727,-60.469,-71.055,-49.239,0,32,10.879
+US,2026,correction,dry,Fukushima City,1.0,0.867,-18.5,-21.304,-15.632,1,34,10.879
+US,2026,correction,dry,Fukushima City,1.25,0.0,-0.09,-0.345,0.0,0,1,10.879
+US,2026,correction,dry,Koriyama,0.5,90.888,-3.48,-5.928,-1.426,0,7,10.879
+US,2026,correction,dry,Koriyama,0.75,35.91,-54.884,-66.354,-42.827,0,31,10.879
+US,2026,correction,dry,Koriyama,1.0,3.191,-33.538,-37.464,-29.282,1,34,10.879
+US,2026,correction,dry,Koriyama,1.25,0.017,-0.259,-0.715,0.0,0,2,10.879
+US,2026,combined,rain,c1,0.5,85.605,1.512,-4.481,5.335,19,3,12.803
+US,2026,combined,rain,c1,0.75,62.764,-1.664,-8.044,3.586,12,9,12.803
+US,2026,combined,rain,c1,1.0,22.349,5.087,0.532,9.76,11,2,12.803
+US,2026,combined,rain,c1,1.25,5.162,2.601,1.054,4.833,6,0,12.803
+US,2026,combined,rain,c3,0.5,68.921,-6.464,-14.157,-0.533,6,12,12.803
+US,2026,combined,rain,c3,0.75,34.214,-16.823,-22.239,-11.906,0,24,12.803
+US,2026,combined,rain,c3,1.0,6.524,-0.405,-2.863,2.184,3,6,12.803
+US,2026,combined,rain,c3,1.25,0.538,0.396,-0.093,1.217,1,0,12.803
+US,2026,combined,rain,c6,0.5,53.819,-18.535,-28.154,-10.073,3,17,12.803
+US,2026,combined,rain,c6,0.75,16.314,-29.525,-34.911,-24.406,0,32,12.803
+US,2026,combined,rain,c6,1.0,2.191,-1.984,-3.574,-0.441,0,6,12.803
+US,2026,combined,rain,c6,1.25,0.119,0.041,-0.24,0.389,0,0,12.803
+US,2026,combined,rain,c12,0.5,42.988,-25.991,-36.568,-16.469,2,20,12.803
+US,2026,combined,rain,c12,0.75,8.553,-32.839,-38.39,-27.762,0,33,12.803
+US,2026,combined,rain,c12,1.0,0.672,-1.697,-2.888,-0.741,0,3,12.803
+US,2026,combined,rain,c12,1.25,0.024,-0.015,-0.159,0.108,0,0,12.803
+US,2026,combined,rain,c24,0.5,34.452,-30.66,-41.237,-20.649,1,22,12.803
+US,2026,combined,rain,c24,0.75,5.074,-30.509,-36.084,-25.273,0,33,12.803
+US,2026,combined,rain,c24,1.0,0.065,-1.037,-1.996,-0.314,0,1,12.803
+US,2026,combined,rain,c24,1.25,0.024,0.011,-0.05,0.114,0,0,12.803
+US,2026,combined,rain,Iwaki Chuodai,0.5,65.585,-15.488,-24.415,-7.993,3,13,12.803
+US,2026,combined,rain,Iwaki Chuodai,0.75,27.332,-43.679,-51.559,-36.21,0,31,12.803
+US,2026,combined,rain,Iwaki Chuodai,1.0,8.046,-21.785,-26.397,-17.383,1,31,12.803
+US,2026,combined,rain,Iwaki Chuodai,1.25,1.865,1.06,-0.588,3.143,2,1,12.803
+US,2026,combined,rain,Tamura gym,0.5,77.851,-1.924,-7.738,2.376,6,7,12.803
+US,2026,combined,rain,Tamura gym,0.75,53.886,-10.158,-14.934,-6.068,0,15,12.803
+US,2026,combined,rain,Tamura gym,1.0,20.646,2.076,-1.26,5.419,11,6,12.803
+US,2026,combined,rain,Tamura gym,1.25,5.124,3.05,1.332,5.239,7,0,12.803
+US,2026,combined,rain,Kawauchi office,0.5,77.905,-1.867,-7.678,2.457,5,8,12.803
+US,2026,combined,rain,Kawauchi office,0.75,53.938,-10.188,-14.983,-6.078,1,16,12.803
+US,2026,combined,rain,Kawauchi office,1.0,20.743,2.124,-1.211,5.45,12,6,12.803
+US,2026,combined,rain,Kawauchi office,1.25,5.164,3.121,1.403,5.354,7,0,12.803
+US,2026,combined,rain,Kawauchi clinic,0.5,75.864,-1.937,-7.773,2.334,5,7,12.803
+US,2026,combined,rain,Kawauchi clinic,0.75,51.576,-10.729,-15.967,-6.177,1,18,12.803
+US,2026,combined,rain,Kawauchi clinic,1.0,19.08,0.873,-2.278,4.157,7,11,12.803
+US,2026,combined,rain,Kawauchi clinic,1.25,4.084,2.206,0.599,4.343,5,0,12.803
+US,2026,combined,rain,Kawauchi Wariyama,0.5,72.389,-6.679,-13.019,-1.507,3,12,12.803
+US,2026,combined,rain,Kawauchi Wariyama,0.75,42.909,-23.726,-29.701,-18.333,0,28,12.803
+US,2026,combined,rain,Kawauchi Wariyama,1.0,14.991,-7.545,-10.724,-4.509,2,22,12.803
+US,2026,combined,rain,Kawauchi Wariyama,1.25,2.915,1.807,0.269,3.692,5,0,12.803
+US,2026,combined,rain,Shirakawa,0.5,52.491,-23.771,-34.552,-14.232,1,18,12.803
+US,2026,combined,rain,Shirakawa,0.75,14.609,-49.339,-57.122,-41.737,0,32,12.803
+US,2026,combined,rain,Shirakawa,1.0,2.56,-15.699,-19.626,-11.736,1,31,12.803
+US,2026,combined,rain,Shirakawa,1.25,0.383,0.212,-0.465,1.116,1,0,12.803
+US,2026,combined,rain,Aizuwakamatsu,0.5,64.411,-16.557,-25.959,-8.475,1,15,12.803
+US,2026,combined,rain,Aizuwakamatsu,0.75,27.024,-45.276,-53.549,-37.516,0,32,12.803
+US,2026,combined,rain,Aizuwakamatsu,1.0,8.439,-23.558,-28.667,-18.649,1,31,12.803
+US,2026,combined,rain,Aizuwakamatsu,1.25,1.982,1.338,-0.423,3.894,2,0,12.803
+US,2026,combined,rain,Minamiaizu,0.5,69.283,-7.763,-14.985,-1.872,3,13,12.803
+US,2026,combined,rain,Minamiaizu,0.75,36.006,-23.365,-29.1,-18.18,0,28,12.803
+US,2026,combined,rain,Minamiaizu,1.0,9.738,-3.429,-5.962,-0.959,1,16,12.803
+US,2026,combined,rain,Minamiaizu,1.25,1.733,1.358,0.14,2.911,4,0,12.803
+US,2026,combined,rain,Iwaki,0.5,69.958,-10.74,-18.33,-4.347,4,14,12.803
+US,2026,combined,rain,Iwaki,0.75,36.998,-31.574,-38.059,-25.693,0,29,12.803
+US,2026,combined,rain,Iwaki,1.0,12.375,-14.278,-17.8,-11.056,1,29,12.803
+US,2026,combined,rain,Iwaki,1.25,2.451,1.284,-0.292,3.131,2,2,12.803
+US,2026,combined,rain,Fukushima City,0.5,48.177,-23.425,-34.45,-13.7,2,16,12.803
+US,2026,combined,rain,Fukushima City,0.75,11.31,-41.037,-47.298,-34.75,0,32,12.803
+US,2026,combined,rain,Fukushima City,1.0,1.362,-8.678,-11.446,-6.196,0,28,12.803
+US,2026,combined,rain,Fukushima City,1.25,0.14,-0.002,-0.455,0.378,1,0,12.803
+US,2026,combined,rain,Koriyama,0.5,64.643,-6.796,-15.984,0.478,5,10,12.803
+US,2026,combined,rain,Koriyama,0.75,29.298,-22.323,-30.565,-14.64,1,21,12.803
+US,2026,combined,rain,Koriyama,1.0,4.474,-8.04,-11.021,-5.437,0,20,12.803
+US,2026,combined,rain,Koriyama,1.25,0.265,-0.337,-0.636,-0.118,0,0,12.803
+US,2026,combined,dry,c1,0.5,66.727,-33.032,-45.42,-21.36,0,26,12.803
+US,2026,combined,dry,c1,0.75,20.866,-77.775,-88.797,-65.207,0,32,12.803
+US,2026,combined,dry,c1,1.0,8.742,-32.342,-40.567,-21.857,2,32,12.803
+US,2026,combined,dry,c1,1.25,4.459,3.776,-0.919,10.843,2,4,12.803
+US,2026,combined,dry,c3,0.5,58.148,-41.009,-54.13,-28.234,0,26,12.803
+US,2026,combined,dry,c3,0.75,16.848,-79.484,-89.41,-67.902,0,33,12.803
+US,2026,combined,dry,c3,1.0,6.541,-13.355,-20.379,-3.992,2,32,12.803
+US,2026,combined,dry,c3,1.25,3.444,3.277,-0.335,9.378,2,1,12.803
+US,2026,combined,dry,c6,0.5,52.549,-45.312,-58.329,-32.481,0,27,12.803
+US,2026,combined,dry,c6,0.75,14.371,-79.044,-88.113,-68.263,0,32,12.803
+US,2026,combined,dry,c6,1.0,5.694,-4.555,-10.794,4.133,2,30,12.803
+US,2026,combined,dry,c6,1.25,2.508,2.366,-0.283,7.028,2,1,12.803
+US,2026,combined,dry,c12,0.5,46.212,-49.244,-61.973,-36.42,0,29,12.803
+US,2026,combined,dry,c12,0.75,11.359,-76.503,-84.556,-66.667,0,33,12.803
+US,2026,combined,dry,c12,1.0,4.938,0.848,-4.556,8.594,2,20,12.803
+US,2026,combined,dry,c12,1.25,1.887,1.836,-0.106,5.648,2,1,12.803
+US,2026,combined,dry,c24,0.5,38.335,-52.788,-64.794,-40.439,0,29,12.803
+US,2026,combined,dry,c24,0.75,8.612,-69.476,-76.699,-61.189,0,33,12.803
+US,2026,combined,dry,c24,1.0,4.305,3.065,-1.503,9.926,2,1,12.803
+US,2026,combined,dry,c24,1.25,1.157,1.144,-0.04,3.699,1,0,12.803
+US,2026,combined,dry,Iwaki Chuodai,0.5,63.705,-32.213,-44.391,-20.849,0,23,12.803
+US,2026,combined,dry,Iwaki Chuodai,0.75,19.749,-74.057,-84.427,-62.177,0,33,12.803
+US,2026,combined,dry,Iwaki Chuodai,1.0,7.581,-31.601,-39.007,-21.937,2,32,12.803
+US,2026,combined,dry,Iwaki Chuodai,1.25,3.811,3.475,-0.468,9.928,2,2,12.803
+US,2026,combined,dry,Tamura gym,0.5,65.127,-31.555,-43.261,-20.421,0,22,12.803
+US,2026,combined,dry,Tamura gym,0.75,21.45,-73.738,-84.462,-61.44,0,31,12.803
+US,2026,combined,dry,Tamura gym,1.0,8.906,-31.67,-39.13,-22.017,2,32,12.803
+US,2026,combined,dry,Tamura gym,1.25,4.849,3.639,-0.897,10.51,2,3,12.803
+US,2026,combined,dry,Kawauchi office,0.5,65.166,-31.556,-43.265,-20.441,0,22,12.803
+US,2026,combined,dry,Kawauchi office,0.75,21.45,-73.728,-84.447,-61.44,0,31,12.803
+US,2026,combined,dry,Kawauchi office,1.0,8.94,-31.663,-39.153,-21.982,2,32,12.803
+US,2026,combined,dry,Kawauchi office,1.25,4.861,3.651,-0.897,10.546,2,3,12.803
+US,2026,combined,dry,Kawauchi clinic,0.5,64.674,-31.658,-43.356,-20.62,0,24,12.803
+US,2026,combined,dry,Kawauchi clinic,0.75,21.123,-73.269,-83.84,-61.011,0,32,12.803
+US,2026,combined,dry,Kawauchi clinic,1.0,8.6,-31.675,-39.044,-22.217,2,32,12.803
+US,2026,combined,dry,Kawauchi clinic,1.25,4.404,3.254,-1.184,10.014,2,3,12.803
+US,2026,combined,dry,Kawauchi Wariyama,0.5,64.061,-31.791,-43.613,-20.725,0,23,12.803
+US,2026,combined,dry,Kawauchi Wariyama,0.75,20.611,-73.232,-83.483,-61.404,0,33,12.803
+US,2026,combined,dry,Kawauchi Wariyama,1.0,8.279,-32.058,-39.35,-23.049,2,32,12.803
+US,2026,combined,dry,Kawauchi Wariyama,1.25,4.023,3.145,-0.96,9.407,2,4,12.803
+US,2026,combined,dry,Shirakawa,0.5,54.01,-39.808,-52.269,-27.764,0,28,12.803
+US,2026,combined,dry,Shirakawa,0.75,14.811,-74.003,-82.934,-63.404,0,33,12.803
+US,2026,combined,dry,Shirakawa,1.0,5.366,-14.992,-21.109,-6.937,2,32,12.803
+US,2026,combined,dry,Shirakawa,1.25,3.139,3.049,-0.18,8.55,2,1,12.803
+US,2026,combined,dry,Aizuwakamatsu,0.5,63.102,-32.332,-44.222,-21.265,0,24,12.803
+US,2026,combined,dry,Aizuwakamatsu,0.75,19.754,-73.518,-83.79,-61.629,0,33,12.803
+US,2026,combined,dry,Aizuwakamatsu,1.0,7.422,-30.916,-38.056,-21.646,2,32,12.803
+US,2026,combined,dry,Aizuwakamatsu,1.25,3.673,3.317,-0.501,9.328,2,1,12.803
+US,2026,combined,dry,Minamiaizu,0.5,59.792,-36.516,-48.983,-24.611,0,23,12.803
+US,2026,combined,dry,Minamiaizu,0.75,18.434,-75.447,-85.55,-63.796,0,33,12.803
+US,2026,combined,dry,Minamiaizu,1.0,6.929,-22.326,-29.334,-13.176,2,32,12.803
+US,2026,combined,dry,Minamiaizu,1.25,3.809,3.544,-0.392,9.831,2,1,12.803
+US,2026,combined,dry,Iwaki,0.5,64.881,-31.67,-43.358,-20.707,0,23,12.803
+US,2026,combined,dry,Iwaki,0.75,20.985,-73.685,-84.065,-61.654,0,32,12.803
+US,2026,combined,dry,Iwaki,1.0,8.102,-31.824,-39.541,-22.119,2,32,12.803
+US,2026,combined,dry,Iwaki,1.25,4.046,3.1,-1.033,9.494,2,3,12.803
+US,2026,combined,dry,Fukushima City,0.5,50.795,-41.824,-54.144,-29.866,0,28,12.803
+US,2026,combined,dry,Fukushima City,0.75,13.881,-72.315,-80.756,-62.355,0,33,12.803
+US,2026,combined,dry,Fukushima City,1.0,5.146,-14.221,-19.937,-6.663,2,32,12.803
+US,2026,combined,dry,Fukushima City,1.25,3.035,2.944,-0.18,8.378,2,1,12.803
+US,2026,combined,dry,Koriyama,0.5,60.81,-33.559,-45.576,-22.375,0,27,12.803
+US,2026,combined,dry,Koriyama,0.75,17.914,-72.879,-82.646,-61.404,0,34,12.803
+US,2026,combined,dry,Koriyama,1.0,6.977,-29.752,-36.93,-20.58,2,32,12.803
+US,2026,combined,dry,Koriyama,1.25,3.553,3.277,-0.421,9.346,2,2,12.803

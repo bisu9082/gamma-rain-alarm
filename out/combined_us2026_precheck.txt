@@ -1,0 +1,3 @@
+P1: stations with correlation of hourly rain >= 0.90: 53 of 53; lowest correlation 1.0000; largest difference 0.00 mm
+P2: at least 40 stations -> passed
+P3: largest change of a mean share of missed releases (5 rules x 4 releases) when the rain of 2025 comes from GHCNh: 0.388 points (limit 3.0) -> passed

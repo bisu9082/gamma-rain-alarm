@@ -1,0 +1,6 @@
+Finland 2026: 23 stations, excluded {('FI', 'Tohmajärvi'): (0.13, 68), ('FI', 'Kajaani'): (0.15, 83), ('FI', 'Muonio'): (0.21, 65), ('FI', 'Salla'): (0.0, 0)}, starts in rain 6420, years 11.0
+N1 dry start, 1 h, limit: combined minus uniform: -40.9 [-43.3, -38.7], stations worse 0, better 23 of 23 -> passed
+N2 rain, 1 h, limit: combined minus uniform, upper limit below 10: 1.5 [-1.2, 4.8], stations worse 3, better 6 of 23 -> passed
+N3 rain, 1 h, limit: combined minus rain-specific: -74.6 [-80.0, -69.0], stations worse 0, better 23 of 23 -> passed
+N4 rain, 6 h, 0.75: combined minus uniform: -23.3 [-26.9, -19.9], stations worse 0, better 22 of 23 -> passed
+N5 false alarms {'uniform': 118, 'rain-specific': 150, 'rain-specific, half': 122, 'correction': 111, 'combined': 115}, ratio 0.97 -> passed

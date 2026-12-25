@@ -50,7 +50,7 @@ for w in('US','FI'):
             for s in SIZES: W.append((w,k,c,s,100*np.mean([sum(p*(z['miss'][sn,'learned',k,c,s]-z['miss'][sn,'learned','uniform',c,s]).sum()/z['n'] for sn,p in(('rain',z['wet_share']),('dry',1-z['wet_share']))) for a,z in S.items() if a[0]==w])))
 pd.DataFrame(W,columns='country rule release size diff'.split()).round(3).to_csv('out/all_starts.csv',index=False)
 # ---- Figure 3: observed shapes
-order=sorted(Z,key=lambda c:Z[c]['h_half']); sc=lambda h:'#009E73' if h==1 else '#56B4E9' if h<=5 else '#CC79A7'; f=plt.figure(figsize=(7.4,3.7),constrained_layout=True); gs=f.add_gridspec(1,3,width_ratios=[1.05,1,1]); a=f.add_subplot(gs[0])
+order=sorted(Z,key=lambda c:Z[c]['h_half']); sc=lambda h:'#bcbddc' if h==1 else '#807dba' if h<=5 else '#3f007d'; f=plt.figure(figsize=(7.4,3.7),constrained_layout=True); gs=f.add_gridspec(1,3,width_ratios=[1.05,1,1]); a=f.add_subplot(gs[0])
 for c in order: v=np.array(Z[c]['shape']); a.plot(np.arange(24)-v.argmax(),v,color=sc(Z[c]['h_half']),lw=1.4,alpha=.85)
 a.axhline(.5,color=INK,lw=.8,ls=(0,(4,2))); a.set_xlim(-6,18); a.set_xticks([-6,0,6,12,18],['−6','0','6','12','18']); a.set_ylim(0,1.04); a.set_xlabel('Hours from the peak'); a.set_ylabel('Increase relative to its peak'); letter(a,'a')
 a.legend(handles=[Line2D([],[],color=sc(h),lw=1.8,label=t) for h,t in((1,'1 h above half peak'),(3,'2 to 5 h'),(30,'29 h or more'))],loc='upper center',bbox_to_anchor=(.5,1.27),ncol=1); b0=None
@@ -73,7 +73,7 @@ a=ax[2]; V=[(None,'Full'),('no decay','No decay'),('linear','Linear\nin rain'),(
 for i,(v,_) in enumerate(V):
     for w,d in(('US',-.18),('FI',.18)):
         y=[T.loc[(w,'rain','learned','peak',c,.75)]['diff'] if v is None else SUP[(SUP.run==v)&(SUP.country==w)&(SUP.start=='rain')&(SUP.rule=='peak')&(SUP.release==c)&(SUP['size']==.75)]['diff'].iloc[0] for c in Z]; a.plot(y,[i+d]*11,'o',ms=3.4,color=COL[w],alpha=.4,mec='none'); a.plot([np.mean(y)]*2,[i+d-.15,i+d+.15],color=COL[w],lw=2.6)
-a.set_yticks(range(4),[v[1] for v in V]); a.set_ylim(3.5,-.5); a.set_xlim(-57,6); a.set_xticks([-50,-25,0],['−50','−25','0']); a.set_title('Observed shapes',fontsize=8,loc='left'); a.set_xlabel('Correction minus uniform\n(points)'); letter(a,'c'); a.legend(handles=[Line2D([],[],color=COL[w],marker='o',ms=4,lw=2,label={'US':'US','FI':'Finland'}[w]) for w in COL],loc='lower left'); save(f,'fig4')
+a.set_yticks(range(4),[v[1] for v in V]); a.set_ylim(3.5,-.5); a.set_xlim(-57,6); a.set_xticks([-50,-25,0],['−50','−25','0']); a.set_title('Observed shapes',fontsize=8,loc='left'); a.set_xlabel('Correction minus uniform\n(points)'); letter(a,'c'); a.legend(handles=[Line2D([],[],color=COL[w],marker='o',ms=4,lw=2,label={'US':'United States','FI':'Finland'}[w]) for w in COL],loc='lower left'); save(f,'fig4')
 # ---- Figure S1: sensitivity (means)
 V=[(None,'Main analysis'),('4 per year','4 false alarms per year'),('24 per year','24 false alarms per year'),('0.2 mm in 1 h','Rain: 0.2 mm in 1 h'),('0.2 mm in 3 h','Rain: 0.2 mm in 3 h'),('1 mm in 6 h','Rain: 1 mm in 6 h'),('seed 1','Other random seed'),('rounded to 1 nSv/h','Finland rounded to 1 nSv h$^{-1}$'),('10 min data','Finland, 10 min data')]
 f,ax=plt.subplots(1,2,figsize=(7.2,3.4),sharey=True,constrained_layout=True)
