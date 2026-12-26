@@ -29,7 +29,7 @@ Run the scripts in this folder and in this order. Results are written to `out/`.
 
 Figures in the paper: 1 = `fig1`, 2 = `fig7`, 3 = `fig2`, 4 = `fig6`, 5 = `fig3`, 6 = `fig4`, 7 = `fig5`, 8 = `fig8`; supplement: S1 = `figS1`. Table S8 is taken from `out/further.csv`, Table S9 from `out/combined_rule.csv` and `out/combined_us2026.csv`, Table S10 from `out/combined_shares.csv` and Table S11 from `out/combined_us2026_verify.csv` and `out/combined_us2026_test.txt`. There is no script 17.
 
-The criteria for the two tests of the combined rule, and the two deviations from the plan of the test in the United States, are in `prereg/` as they were saved before each step.
+The criteria for the three tests of the five rules and for the two tests of the combined rule, with the two deviations from the plan of the test in the United States, are in `prereg/` as they were saved before each step.
 
 | Source | Used for | Where |
 |---|---|---|
@@ -45,4 +45,4 @@ Assumption to know about: a RadNet time stamp is read as the end of the averagin
 
 Licence: MIT for the code. Finnish data are used under CC BY 4.0 (STUK and the Finnish Meteorological Institute).
 
-Cite as: Shin, M., Lee, J., Park, J., Lee, S., Lee, Y., Kang, K. (2026). Alarm rules for gamma dose-rate networks in rain (v1.0.4). Zenodo. https://doi.org/10.5281/zenodo.25566777 (this DOI always leads to the latest version)
+Cite as: Shin, M., Lee, J., Park, J., Lee, S., Lee, Y., Kang, K. (2026). Alarm rules for gamma dose-rate networks in rain (v1.0.5). Zenodo. https://doi.org/10.5281/zenodo.25566777 (this DOI always leads to the latest version)

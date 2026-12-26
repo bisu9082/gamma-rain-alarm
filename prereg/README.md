@@ -1,14 +1,29 @@
-# Criteria fixed in advance for the tests of the combined rule
+# Criteria fixed in advance
 
-These are the working files that fixed each step before the data or results named in them existed. They are unchanged copies of the originals, which were written in Korean; the summaries below are translations. Times are Korea Standard Time (UTC+9) and are the times at which the originals were saved on the authors' computer.
+These are the working files that fixed each step before the data or results named in them existed: the three tests of the five rules (files 0a to 0c) and the two tests of the combined rule (files 1 to 5). They are unchanged copies of the originals, which were written in Korean; the summaries below are translations. Times are Korea Standard Time (UTC+9) and are the times at which the originals were saved on the authors' computer.
 
 | File | Saved | SHA-256 (first 12) | Content |
 |---|---|---|---|
+| `0a_first_test_criteria_ko.md` | 2026-12-23 13:52 | ca9a7edc0d4f | First test: new stations, criteria C1 to C5, hypothesis H1 |
+| `0b_second_test_criteria_ko.md` | 2026-12-23 14:11 | 660e7c63a716 | Second test: stations where rain explains dose rate, criteria G1 to G4 |
+| `0c_third_test_criteria_ko.md` | 2026-12-23 15:14 | 50bfb5769318 | Third test: observed shapes, criteria R1 to R3 |
 | `1_finland_2026_criteria_ko.md` | 2026-12-24 22:15 | 8711f4866efa | Combined rule, test in Finland |
 | `2_us_2026_criteria_ko.md` | 2026-12-24 23:07 | 011eed1dca84 | Test in the United States, with checks of the new rain record |
 | `3_us_2026_note_before_check_P3_ko.md` | 2026-12-24 23:08 | 39339a08026e | How check P3 is read, written before it was run |
 | `4_us_2026_deviation_1_ko.md` | 2026-12-25 11:01 | fed2fe8b75a2 | First deviation: reading of empty hourly rain |
 | `5_us_2026_deviation_2_ko.md` | 2026-12-25 11:12 | 19e23e15fe10 | Second deviation: verification against 5 min precipitation |
+
+## 0a. First test (`3_analyse.py`)
+
+Written when only the list of stations, their distances and the number of dose-rate values per year had been seen. Stations: in Finland every station within 3 km of a rain gauge and more than 30 km from the six development stations, one per gauge (30); in the United States every RadNet station with at least 9000 h of dose rate in May to October of 2019 to 2022 and 6000 h in 2023 to 2025, without those of development and pilot, and without those whose gauge recorded less than 250 mm on average in May to October. A station is dropped when either period holds less than 0.5 years of hours with both dose rate and rain, or when the test period has fewer than 100 release starts in rain. Hourly data, May to October; settings learned from 2019 to 2022 and applied to 2023 to 2025; 12 false alarms per year; wet means at least 1 mm in the preceding 3 h. Five rules as in the paper. Releases: constant, 1 to 24 h, at 0.75 times the detection limit; three shapes that vary in time; a constant 10 nSv/h. Criteria, to be met in each country: C1, correction better than the uniform rule for 6 h releases at 80% of stations or more; C2, correction worse for any duration at 10% of stations or fewer; C3, false alarms of the correction at most 1.25 times those of the uniform rule; C4, rain-specific rule worse for 1 h at 80% or more and better for 24 h at 80% or more; C5, correction better on average for each of the three shapes that vary in time, with an interval that excludes zero. Reported whatever the outcome: hypothesis H1 (the correction scaled by uncertainty misses more 1 h releases than the unscaled one), the 10 nSv/h release, 10 min data for Finland.
+
+## 0b. Second test (`3_analyse.py`)
+
+Written when only the number of dose-rate values per station and year had been seen. Stations: the 43 RadNet stations not used before with at least 8000 h of dose rate in May to October, without those with less than 250 mm of rain or a gauge record less than half complete. Each record is split at the turn of the year that makes the two periods most alike, with at least 0.5 years on either side. Criteria for stations with R2 of 0.3 or more in the learning period (the value is not to be changed): G1 to G3 as C1 to C3; G4, the benefit at 6 h is larger than at stations with R2 below 0.3, with an interval that excludes zero. No verdict if fewer than 8 stations lie above 0.3 or fewer than 5 below.
+
+## 0c. Third test (`3_analyse.py`)
+
+Written before any alarm rule had been run on the observed shapes. Eleven shapes from Fukushima Prefecture, 15 March 2011, 24 hourly values from arrival, peak scaled to 0.75 times the detection limit; the 80 stations of the first two tests with unchanged settings. Criteria: R1, the rain-specific rule misses more for at least 4 of the 6 shapes that stay above half of their peak for 1 to 3 h, in each country; R2, it misses fewer for all 3 shapes of 29 h or more, in each country; R3, the correction misses fewer than the uniform rule for all 11 shapes in Finland. The file states what was known beforehand: for the three synthetic shapes of the first two tests the rain-specific rule had missed fewer releases, so that R1 could fail. No further tests with observed shapes were to be added afterwards.
 
 ## 1. Finland, May to October 2026 (`16_combined_rule.py`)
 
